@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Business – Refrens (Replica)</title>
+  <style>
+    :root {
+      --purple: #864bd8;
+      --purple-dark: #6e3bb8;
+      --border: #d5d5d5;
+      --bg: #f6f6f6;
+      --radius: 8px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg);
+    }
+    /* ── top bar with logout ── */
+    .topbar {
+      width: 100%; height: 52px; background: var(--purple);
+      color: #fff; display: flex; align-items: center; justify-content: flex-end;
+      padding: 0 22px; box-shadow: 0 2px 4px rgba(0,0,0,.06);
+    }
+    .logout-btn {
+      background: transparent; border: 1px solid #fff; color: #fff;
+      padding: 6px 16px; font-size: 0.9rem; border-radius: var(--radius); cursor: pointer;
+    }
+    .logout-btn:hover { background: rgba(255,255,255,0.14); }
+    /* ── form box ── */
+    .container {
+      max-width: 520px; margin: 60px auto; background: #fff; padding: 32px;
+      border-radius: 12px; box-shadow: 0 0 14px rgba(0, 0, 0, 0.08);
+    }
+    h2 { margin: 0 0 24px; font-size: 1.4rem; }
+    label { display: block; font-weight: 600; margin-top: 18px; }
+    input[type="text"], input[type="tel"], select {
+      width: 100%; padding: 10px 12px; margin-top: 6px; border: 1px solid var(--border);
+      border-radius: var(--radius); font-size: 0.95rem;
+    }
+    input:focus, select:focus { outline: none; border-color: var(--purple); box-shadow: 0 0 0 2px #ece2ff; }
+    .phone-group { display: flex; align-items: center; margin-top: 6px; border: 1px solid var(--border); border-radius: var(--radius); padding-left: 10px; overflow: hidden; }
+    .phone-group input { flex: 1; border: none; padding-left: 8px; }
+    .phone-group input:focus { outline: none; box-shadow: none; }
+    .flag img { width: 24px; height: 18px; object-fit: cover; border-radius: 2px; display: block; }
+    .switch { position: relative; display: inline-block; width: 46px; height: 24px; }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: .3s; border-radius: 24px; }
+    .slider:before { position: absolute; content: ""; height: 18px; width: 18px; left: 3px; bottom: 3px; background-color: white; transition: .3s; border-radius: 50%; }
+    input:checked + .slider { background-color: var(--purple); }
+    input:checked + .slider:before { transform: translateX(22px); }
+    .primary-btn { width: 100%; margin-top: 32px; padding: 12px; background: var(--purple); border: none; color: #fff; font-size: 1rem; border-radius: var(--radius); cursor: pointer; }
+    .primary-btn:hover { background: var(--purple-dark); }
+    .link-btn { margin-top: 8px; background: transparent; border: none; color: var(--purple); cursor: pointer; font-size: 0.92rem; padding: 0; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <!-- top bar -->
+  <div class="topbar">
+    <button class="logout-btn" onclick="window.location.href='login.html'">Logout</button>
+  </div>
+
+  <div class="container">
+    <h2>Tell us about your business</h2>
+    <label for="businessName">1. Business Name*</label>
+    <input type="text" id="businessName" placeholder="If you're a freelancer, add your personal name" />
+    <button id="addBrandBtn" class="link-btn">+ Add Brand or Display name</button>
+    <div id="brandField" class="hidden">
+      <label for="brandName">Brand / Display Name</label>
+      <input type="text" id="brandName" placeholder="Your Brand or Display Name" />
+    </div>
+    <label for="teamSize">2. Team Size*</label>
+    <select id="teamSize">
+      <option value="">Select Team Size</option>
+      <option>1-5</option>
+      <option>6-20</option>
+      <option>21-50</option>
+      <option>50+</option>
+    </select>
+    <label for="website">3. Website</label>
+    <input type="text" id="website" placeholder="Your Work Website" />
+    <label for="phone">4. Phone Number*</label>
+    <div class="phone-group">
+      <span class="flag"><img id="flagImg" src="https://flagcdn.com/24x18/in.png" alt="Country flag" /></span>
+      <input type="tel" id="phone" placeholder="+91" oninput="this.value=this.value.replace(/[^0-9]/g,'')" />
+    </div>
+    <label for="country">5. Country*</label>
+    <select id="country">
+      <option value="in" data-code="91">India</option>
+      <option value="us" data-code="1">United States</option>
+      <option value="gb" data-code="44">United Kingdom</option>
+      <option value="au" data-code="61">Australia</option>
+      <option value="ca" data-code="1">Canada</option>
+    </select>
+    <label for="currency">6. Currency*</label>
+    <select id="currency">
+      <option>Indian Rupee (INR, ₹)</option>
+      <option>US Dollar ($)</option>
+      <option>Euro (€)</option>
+      <option>British Pound (£)</option>
+      <option>Australian Dollar (A$)</option>
+    </select>
+    <div class="toggle-container" style="margin-top: 22px; display:flex; align-items:center; justify-content: space-between;">
+      <span style="font-weight:600;">7. Have GST Number?</span>
+      <label class="switch">
+        <input type="checkbox" id="gstToggle" />
+        <span class="slider"></span>
+      </label>
+    </div>
+    <div id="gstField" class="hidden">
+      <label for="gstNumber" style="margin-top:12px;">GST Number</label>
+      <input type="text" id="gstNumber" placeholder="Enter Your GST Number" />
+    </div>
+    <label for="purpose">8. What do you want to use Refrens for?*</label>
+    <select id="purpose">
+      <option value="">Select...</option>
+      <option>Invoices</option>
+      <option>CRM</option>
+      <option>Estimates</option>
+      <option>Accounting</option>
+    </select>
+    <button class="primary-btn" onclick="window.location.href='dashboard.html'">Save &amp; Continue</button>
+  </div>
+
+  <script>
+    // Brand toggle
+    const addBrandBtn = document.getElementById("addBrandBtn");
+    const brandField  = document.getElementById("brandField");
+    addBrandBtn.addEventListener("click", () => {
+      brandField.classList.toggle("hidden");
+      addBrandBtn.textContent = brandField.classList.contains("hidden") ? "+ Add Brand or Display name" : "− Remove Brand or Display name";
+    });
+    // GST toggle
+    const gstToggle = document.getElementById("gstToggle");
+    const gstField  = document.getElementById("gstField");
+    gstToggle.addEventListener("change", () => gstField.classList.toggle("hidden", !gstToggle.checked));
+    // Country + flag + dial code
+    const countrySelect = document.getElementById("country");
+    const flagImg       = document.getElementById("flagImg");
+    const phoneInput    = document.getElementById("phone");
+    function updateFlagAndCode() {
+      const opt  = countrySelect.options[countrySelect.selectedIndex];
+      const iso  = opt.value.toLowerCase();
+      const code = opt.getAttribute("data-code");
+      flagImg.src = `https://flagcdn.com/24x18/${iso}.png`;
+      phoneInput.placeholder = `+${code}`;
+    }
+    countrySelect.addEventListener("change", updateFlagAndCode);
+    updateFlagAndCode();
+  </script>
+</body>
+</html>

@@ -3,45 +3,121 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Refrens Clone</title>
+  <title>Index | Ailexity</title>
   <link rel="stylesheet" href="src/css/styles.css">
 </head>
 <body>
-  <header class="header">
+  <img src="https://ailexity.com/assets/imgs/ailexity%20logo%20white.png" alt="Ailexity Logo" class="logo-icon header-logo-fixed">
+  <a href="signup.html" class="register-btn register-btn-fixed">Register</a>
+  <div class="topbar"></div>
+  <header class="header header-purple">
     <div class="container nav-container">
-      <div class="logo">
-        <a href="#">Refrens</a>
-      </div>
-      <nav class="nav">
-        <ul class="nav-list">
-          <li><a href="#">Products</a></li>
-          <li><a href="#">Solutions</a></li>
-          <li><a href="#">Resources</a></li>
-          <li><a href="#">Pricing</a></li>
+      <div class="nav-right-group">
+        <ul class="nav-list nav-list-row">
+          <li class="nav-dropdown nav-products">
+            <a href="#" id="productsDropdownBtn">Products <span class="dropdown-arrow">▼</span></a>
+            <div class="dropdown-menu products-dropdown-menu" id="productsDropdownMenu">
+              <div class="dropdown-col">
+                <div class="dropdown-heading"><span class="dropdown-icon">📁</span> Solutions</div>
+                <div class="dropdown-item">Accounting Software</div>
+                <div class="dropdown-item">GST Billing Software</div>
+                <div class="dropdown-item">Invoicing Software</div>
+                <div class="dropdown-item">Quotation Software</div>
+                <div class="dropdown-item">e-Invoicing Software</div>
+                <div class="dropdown-item">eWay Bill Software</div>
+                <div class="dropdown-item">Inventory Software</div>
+                <div class="dropdown-item">Invoicing API</div>
+                <div class="dropdown-item">Sales CRM</div>
+                <div class="dropdown-item">Lead Management Software</div>
+                <div class="dropdown-item">Download Mobile App</div>
+              </div>
+              <div class="dropdown-col">
+                <div class="dropdown-heading"><span class="dropdown-icon">💻</span> Free Tools</div>
+                <div class="dropdown-item">GST Invoice Maker</div>
+                <div class="dropdown-item">Invoice Generator</div>
+                <div class="dropdown-item">Quotation Generator</div>
+                <div class="dropdown-item">Create Proforma Invoice</div>
+                <div class="dropdown-item">Create Purchase Order</div>
+                <div class="dropdown-item">Create Delivery Challan</div>
+                <div class="dropdown-item">Quotation Templates</div>
+                <div class="dropdown-item">Commercial Invoice</div>
+                <div class="dropdown-item">Consulting Invoice</div>
+              </div>
+              <div class="dropdown-col">
+                <div class="dropdown-heading"><span class="dropdown-icon">📚</span> Categories</div>
+                <div class="dropdown-item">SMBs</div>
+                <div class="dropdown-item">Consultants</div>
+                <div class="dropdown-item">Startups</div>
+                <div class="dropdown-item">Chartered Accountant</div>
+                <div class="dropdown-item">Export/Import Business</div>
+                <div class="dropdown-item">Professional Services</div>
+                <div class="dropdown-item">Freelancers/Self-Employed</div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-dropdown nav-country">
+            <a href="#" id="countryDropdownBtn">IN India <span class="dropdown-arrow">▼</span></a>
+            <div class="dropdown-menu" id="countryDropdownMenu">
+              <div class="dropdown-col">
+                <div class="dropdown-item"><span class="country-code">🌐</span> Global</div>
+                <div class="dropdown-item"><span class="country-code">IN</span> India</div>
+                <div class="dropdown-item"><span class="country-code">VN</span> Vietnam</div>
+                <div class="dropdown-item"><span class="country-code">AE</span> UAE</div>
+                <div class="dropdown-item"><span class="country-code">GB</span> United Kingdom</div>
+                <div class="dropdown-item"><span class="country-code">US</span> USA</div>
+                <div class="dropdown-item"><span class="country-code">MY</span> Malaysia</div>
+                <div class="dropdown-item"><span class="country-code">ZA</span> South Africa</div>
+                <div class="dropdown-item"><span class="country-code">BD</span> Bangladesh</div>
+                <div class="dropdown-item"><span class="country-code">PK</span> Pakistan</div>
+                <div class="dropdown-item"><span class="country-code">ZW</span> Zimbabwe</div>
+                <div class="dropdown-item"><span class="country-code">NG</span> Nigeria</div>
+                <div class="dropdown-item"><span class="country-code">LK</span> Sri Lanka</div>
+              </div>
+              <div class="dropdown-col">
+                <div class="dropdown-item"><span class="country-code">KE</span> Kenya</div>
+                <div class="dropdown-item"><span class="country-code">AU</span> Australia</div>
+                <div class="dropdown-item"><span class="country-code">CA</span> Canada</div>
+                <div class="dropdown-item"><span class="country-code">SG</span> Singapore</div>
+                <div class="dropdown-item"><span class="country-code">PH</span> Philippines</div>
+                <div class="dropdown-item"><span class="country-code">ID</span> Indonesia</div>
+                <div class="dropdown-item"><span class="country-code">SA</span> السعودية</div>
+                <div class="dropdown-item"><span class="country-code">HK</span> Hong Kong</div>
+                <div class="dropdown-item"><span class="country-code">BH</span> Bahrain</div>
+                <div class="dropdown-item"><span class="country-code">QA</span> Qatar</div>
+                <div class="dropdown-item"><span class="country-code">KW</span> Kuwait</div>
+                <div class="dropdown-item"><span class="country-code">OM</span> Oman</div>
+                <div class="dropdown-item"><span class="country-code">SA</span> Saudi Arabia</div>
+              </div>
+            </div>
+          </li>
         </ul>
-      </nav>
-      <div class="nav-actions">
-        <a href="#" class="login-btn">Login</a>
-        <a href="#" class="signup-btn">Sign Up</a>
       </div>
     </div>
   </header>
-  <!-- Content will be added here -->
-  <section class="hero">
-    <div class="container hero-container">
-      <div class="hero-content">
-        <h1 class="hero-title">Create Invoices, Quotations & More</h1>
-        <p class="hero-subtitle">India's most powerful invoicing & business management platform for freelancers & agencies.</p>
-        <a href="#" class="hero-cta">Create Free Invoice</a>
+  <section class="hero hero-flex">
+    <div class="container hero-container hero-flex">
+      <div class="hero-content hero-left">
+        <h1 class="hero-title gradient-text">Business OS of the Future</h1>
+        <p class="hero-subtitle">Everything you need to operate your business...<br>with a bit of <span class="magical">magical touch ✨</span></p>
+        <div class="hero-features">
+          <div class="feature-icon-block"><span>💼</span><div>Clients</div></div>
+          <div class="feature-icon-block"><span>🏢</span><div>Vendors</div></div>
+          <div class="feature-icon-block"><span>📈</span><div>Sales</div></div>
+          <div class="feature-icon-block"><span>💳</span><div>Payments</div></div>
+          <div class="feature-icon-block"><span>📦</span><div>Inventory</div></div>
+          <div class="feature-icon-block"><span>🧾</span><div>Invoicing</div></div>
+          <div class="feature-icon-block"><span>💰</span><div>Expenses</div></div>
+          <div class="feature-icon-block"><span>📊</span><div>Accounting</div></div>
+        </div>
       </div>
-      <div class="hero-image">
-        <img src="https://via.placeholder.com/480x320?text=Hero+Image" alt="Hero Illustration">
-      </div>
+    </div>
+    <div class="hero-cta-row">
+      <a href="signup.html" class="hero-cta-main">Get Started</a>
     </div>
   </section>
   <section class="features">
     <div class="container features-container">
-      <h2 class="features-title">Why Choose Refrens?</h2>
+      <h2 class="features-title">Why Choose Ailexity?</h2>
       <div class="features-list">
         <div class="feature-item">
           <div class="feature-icon">💡</div>
@@ -71,69 +147,58 @@
       <h2 class="testimonials-title">What Our Users Say</h2>
       <div class="testimonials-list">
         <div class="testimonial-item">
-          <div class="testimonial-img"><img src="https://via.placeholder.com/64" alt="User 1"></div>
-          <blockquote class="testimonial-quote">"Refrens made invoicing so easy and professional. My clients love it!"</blockquote>
+          <div class="testimonial-img"><img src="https://assets.refrens.com/292_Aniket_Refrens_Invoice_Software_User_eeaa17c00c.webp" alt="User 1"></div>
+          <blockquote class="testimonial-quote">"Ailexity made invoicing so easy and professional. My clients love it!"</blockquote>
           <div class="testimonial-user">Amit S., Freelancer</div>
         </div>
         <div class="testimonial-item">
-          <div class="testimonial-img"><img src="https://via.placeholder.com/64" alt="User 2"></div>
+          <div class="testimonial-img"><img src="https://assets.refrens.com/373_Anjani_1d9adb0a92.webp" alt="User 2"></div>
           <blockquote class="testimonial-quote">"The analytics and reports help me track my business growth effortlessly."</blockquote>
           <div class="testimonial-user">Priya K., Agency Owner</div>
         </div>
         <div class="testimonial-item">
-          <div class="testimonial-img"><img src="https://via.placeholder.com/64" alt="User 3"></div>
+          <div class="testimonial-img"><img src="https://assets.refrens.com/406_snehal_f436be07b2.webp" alt="User 3"></div>
           <blockquote class="testimonial-quote">"Secure, reliable, and super easy to use. Highly recommended!"</blockquote>
           <div class="testimonial-user">Rahul M., Consultant</div>
         </div>
       </div>
     </div>
   </section>
-  <section class="pricing">
-    <div class="container pricing-container">
-      <h2 class="pricing-title">Simple & Transparent Pricing</h2>
-      <div class="pricing-list">
-        <div class="pricing-item">
-          <h3 class="plan-name">Free</h3>
-          <div class="plan-price">₹0<span>/month</span></div>
-          <ul class="plan-features">
-            <li>Unlimited Invoices</li>
-            <li>Client Management</li>
-            <li>Basic Analytics</li>
-          </ul>
-          <a href="#" class="plan-cta">Get Started</a>
+  <section class="faq-section">
+    <div class="container faq-container">
+      <h2 class="faq-title">Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-question">What is Ailexity?</div>
+          <div class="faq-answer">Ailexity is a modern business management platform designed to help you manage clients, sales, payments, and more—all in one place.</div>
         </div>
-        <div class="pricing-item popular">
-          <h3 class="plan-name">Premium</h3>
-          <div class="plan-price">₹499<span>/month</span></div>
-          <ul class="plan-features">
-            <li>All Free Features</li>
-            <li>Advanced Analytics</li>
-            <li>Priority Support</li>
-            <li>Custom Branding</li>
-          </ul>
-          <a href="#" class="plan-cta">Start Free Trial</a>
+        <div class="faq-item">
+          <div class="faq-question">Is Ailexity free to use?</div>
+          <div class="faq-answer">Ailexity offers a free plan with essential features. You can upgrade to access advanced tools as your business grows.</div>
         </div>
-        <div class="pricing-item">
-          <h3 class="plan-name">Enterprise</h3>
-          <div class="plan-price">Custom</div>
-          <ul class="plan-features">
-            <li>All Premium Features</li>
-            <li>Dedicated Account Manager</li>
-            <li>API Access</li>
-            <li>Custom Integrations</li>
-          </ul>
-          <a href="#" class="plan-cta">Contact Sales</a>
+        <div class="faq-item">
+          <div class="faq-question">Can I manage invoices and payments?</div>
+          <div class="faq-answer">Yes! Ailexity lets you create invoices, track payments, and manage your business finances easily.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">Is my data secure?</div>
+          <div class="faq-answer">Absolutely. We use industry-standard security practices to keep your data safe and private.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">How do I get started?</div>
+          <div class="faq-answer">Just click the Register button at the top to create your free account and start exploring Ailexity!</div>
         </div>
       </div>
     </div>
   </section>
-  <section class="final-cta">
-    <div class="container final-cta-container">
-      <h2 class="final-cta-title">Ready to Simplify Your Business?</h2>
-      <p class="final-cta-text">Join thousands of freelancers and agencies using Refrens to manage their business smarter and faster.</p>
-      <a href="#" class="final-cta-btn">Get Started for Free</a>
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#" class="footer-logo">Ailexity</a>
+        <div class="footer-copy">&copy; 2024 Ailexity. All rights reserved.</div>
+      </div>
     </div>
-  </section>
+  </footer>
   <script src="src/js/main.js"></script>
 </body>
 </html> 

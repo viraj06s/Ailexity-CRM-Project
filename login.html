@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login | Ailexity</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:400,600&display=swap">
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background-color: #f9fafc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .login-container {
+      background: white;
+      padding: 40px 64px 32px 64px;
+      border-radius: 12px;
+      width: 100%;
+      max-width: 500px;
+      min-height: unset;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: #222;
+      font-weight: 600;
+      font-size: 2rem;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+      color: #333;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      max-width: unset;
+    }
+
+    .extra-text {
+      text-align: right;
+      font-size: 14px;
+      margin-top: -12px;
+      margin-bottom: 1.2rem;
+    }
+
+    .extra-text a {
+      color: #8b3dff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    button[type="submit"] {
+      background-color: #8b3dff;
+      color: white;
+      width: 100%;
+      padding: 12px;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      margin-top: 0;
+      margin-bottom: 0;
+      max-width: unset;
+    }
+
+    .or-divider {
+      text-align: center;
+      margin: 1.5rem 0;
+      font-size: 14px;
+      color: #666;
+      position: relative;
+      width: 100%;
+    }
+
+    .or-divider::before,
+    .or-divider::after {
+      content: '';
+      height: 1px;
+      width: 40%;
+      background-color: #ccc;
+      position: absolute;
+      top: 50%;
+    }
+
+    .or-divider::before { left: 0; }
+    .or-divider::after { right: 0; }
+
+    .support-text {
+      text-align: center;
+      font-size: 14px;
+      margin-top: 1.2rem;
+    }
+
+    .support-text a {
+      color: #8b3dff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .signup-link {
+      text-align: center;
+      margin-top: 1.5rem;
+      font-size: 14px;
+    }
+
+    .signup-link a {
+      color: #8b3dff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .g_id_signin, #g_id_onload {
+      width: 100%;
+      margin-bottom: 1.5rem;
+      display: block;
+    }
+
+    form {
+      width: 100%;
+      margin: 0;
+      display: block;
+    }
+  </style>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+
+  <div class="login-container">
+    <h1>Log in to your Ailexity account</h1>
+
+    <!-- Google Sign-In -->
+    <div id="g_id_onload"
+         data-client_id="YOUR_GOOGLE_CLIENT_ID"
+         data-context="signin"
+         data-ux_mode="popup"
+         data-callback="handleCredentialResponse"
+         data-auto_prompt="false">
+    </div>
+
+    <div class="g_id_signin"
+         data-type="standard"
+         data-shape="rectangular"
+         data-theme="outline"
+         data-text="continue_with"
+         data-size="large"
+         data-logo_alignment="left">
+    </div>
+
+    <div class="or-divider">OR</div>
+
+    <!-- Email Login Form -->
+    <form onsubmit="handleManualLogin(event)">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password" required />
+
+      <div class="extra-text">
+        <a href="Forgotpassword.html">Forgot password?</a>
+      </div>
+
+      <button type="submit">Login</button>
+    </form>
+
+
+    <div class="signup-link">
+      Don't have an account? <a href="signup.html">Sign up now</a>
+    </div>
+  </div>
+
+  <script>
+    function handleCredentialResponse(response) {
+      const data = parseJwt(response.credential);
+      alert("Logged in as " + data.email);
+      window.location.href = "aboutbussiness.html";
+    }
+
+    function parseJwt(token) {
+      const base64Url = token.split('.')[1];
+      const base64 = base64Url.replace(/-/g, '+').replace(/_/g, '/');
+      return JSON.parse(atob(base64));
+    }
+
+    function handleManualLogin(e) {
+      e.preventDefault();
+      alert("Login successful!");
+      window.location.href = "aboutbussiness.html";
+    }
+  </script>
+
+</body>
+</html>

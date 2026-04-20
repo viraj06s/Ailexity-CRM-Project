@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up | Ailexity</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:400,600&display=swap">
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .signup-container {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      width: 100%;
+      max-width: 460px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: #222;
+      font-weight: 600;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+      color: #333;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .phone-group {
+      display: flex;
+      gap: 10px;
+    }
+
+    .phone-code {
+      width: 30%;
+    }
+
+    .phone-input {
+      width: 70%;
+    }
+
+    .strength-indicator {
+      font-size: 14px;
+      margin-top: -10px;
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+
+    .strength-weak { color: red; }
+    .strength-medium { color: orange; }
+    .strength-strong { color: green; }
+
+    button {
+      background-color: #8b3dff;
+      color: white;
+      width: 100%;
+      padding: 12px;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .checkbox-center {
+      text-align: center;
+      margin: 1rem 0;
+      font-size: 14px;
+    }
+
+    .checkbox-center input {
+      margin-right: 6px;
+    }
+
+    .checkbox-center a {
+      color: #8b3dff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .or-divider {
+      text-align: center;
+      margin: 1.5rem 0;
+      font-size: 14px;
+      color: #666;
+      position: relative;
+    }
+
+    .or-divider::before,
+    .or-divider::after {
+      content: '';
+      height: 1px;
+      width: 40%;
+      background-color: #ccc;
+      position: absolute;
+      top: 50%;
+    }
+
+    .or-divider::before { left: 0; }
+    .or-divider::after { right: 0; }
+
+    .login-link {
+      text-align: center;
+      margin-top: 1.5rem;
+      font-size: 14px;
+    }
+
+    .login-link a {
+      color: #8b3dff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .g_id_signin {
+      width: 100%;
+      margin-bottom: 1.5rem;
+    }
+  </style>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+
+  <div class="signup-container">
+    <h2>Create Your Free Ailexity Account</h2>
+
+    <!-- Google Sign-In -->
+    <div id="g_id_onload"
+         data-client_id="YOUR_GOOGLE_CLIENT_ID"
+         data-context="signup"
+         data-ux_mode="popup"
+         data-callback="handleCredentialResponse"
+         data-auto_prompt="false">
+    </div>
+
+    <div class="g_id_signin"
+         data-type="standard"
+         data-shape="rectangular"
+         data-theme="outline"
+         data-text="continue_with"
+         data-size="large"
+         data-logo_alignment="left">
+    </div>
+
+    <div class="or-divider">OR</div>
+
+    <form onsubmit="handleManualSignup(event)">
+      <label for="country">Country</label>
+      <select id="country" onchange="updatePhoneCode()" required>
+        <option value="">Select Country</option>
+        <option value="India" data-code="+91">India</option>
+        <option value="USA" data-code="+1">USA</option>
+        <option value="UK" data-code="+44">United Kingdom</option>
+        <option value="Japan" data-code="+81">Japan</option>
+        <option value="Germany" data-code="+49">Germany</option>
+        <option value="Australia" data-code="+61">Australia</option>
+        <option value="Canada" data-code="+1">Canada</option>
+        <option value="France" data-code="+33">France</option>
+        <option value="Other" data-code="">Other</option>
+      </select>
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required />
+
+      <label for="phone">Phone Number</label>
+      <div class="phone-group">
+        <input type="text" id="phone-code" class="phone-code" placeholder="+XX" readonly />
+        <input type="tel" id="phone" class="phone-input" placeholder="Enter your phone number" required />
+      </div>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Create a password" required oninput="checkPasswordStrength(this.value)" />
+      <div id="password-strength" class="strength-indicator"></div>
+
+      <button type="submit">Sign Up</button>
+    </form>
+
+    <div class="login-link">
+      Already have an account? <a href="login.html">Login here</a>
+    </div>
+  </div>
+
+  <script>
+    function updatePhoneCode() {
+      const countrySelect = document.getElementById("country");
+      const selectedOption = countrySelect.options[countrySelect.selectedIndex];
+      const code = selectedOption.getAttribute("data-code") || "";
+      document.getElementById("phone-code").value = code;
+    }
+
+    function checkPasswordStrength(password) {
+      const strengthDisplay = document.getElementById("password-strength");
+      const strongRegex = new RegExp("^(?=.[a-z])(?=.[A-Z])(?=.\\d)(?=.[!@#$%^&*]).{8,}$");
+      const mediumRegex = new RegExp("^((?=.[a-z])(?=.[A-Z])|(?=.[A-Z])(?=.\\d)|(?=.[a-z])(?=.\\d)).{6,}$");
+
+      if (strongRegex.test(password)) {
+        strengthDisplay.textContent = "Strength: Strong";
+        strengthDisplay.className = "strength-indicator strength-strong";
+      } else if (mediumRegex.test(password)) {
+        strengthDisplay.textContent = "Strength: Medium";
+        strengthDisplay.className = "strength-indicator strength-medium";
+      } else {
+        strengthDisplay.textContent = "Strength: Weak";
+        strengthDisplay.className = "strength-indicator strength-weak";
+      }
+    }
+
+    function handleCredentialResponse(response) {
+      const data = parseJwt(response.credential);
+      alert("Signed in as " + data.email);
+      window.location.href = "aboutbussiness.html";
+    }
+
+    function parseJwt(token) {
+      const base64Url = token.split('.')[1];
+      const base64 = base64Url.replace(/-/g, '+').replace(/_/g, '/');
+      return JSON.parse(atob(base64));
+    }
+
+    function handleManualSignup(e) {
+      e.preventDefault();
+      alert("Account created successfully!");
+      window.location.href = "aboutbussiness.html";
+    }
+  </script>
+
+</body>
+</html>

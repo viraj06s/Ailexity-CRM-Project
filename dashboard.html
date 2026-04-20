@@ -1,0 +1,2568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | Ailexity</title>
+  <link rel="stylesheet" href="src/css/dashboard.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Modern Header Bar -->
+  <div class="dashboard-header-bar">
+    <div class="header-left">
+      <span class="menu-icon" id="sidebarToggle">
+        <i class="fas fa-bars"></i>
+      </span>
+      <div class="header-brand">
+        <div class="brand-logo">
+          <i class="fas fa-cube"></i>
+        </div>
+        <span class="header-logo">Ailexity</span>
+      </div>
+    </div>
+    <div class="header-center">
+      <div class="breadcrumb-nav">
+        <span class="breadcrumb-item active">Dashboard</span>
+        <i class="fas fa-chevron-right"></i>
+        <span class="breadcrumb-item">Overview</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="header-actions">
+        <button class="action-btn" title="Notifications">
+          <i class="fas fa-bell"></i>
+          <span class="notification-badge">3</span>
+        </button>
+        <button class="action-btn" title="Help">
+          <i class="fas fa-question-circle"></i>
+        </button>
+        <div class="user-profile">
+          <div class="user-avatar">
+            <img src="https://ui-avatars.com/api/?name=Admin+User&background=6e00ff&color=fff&size=40" alt="User Avatar">
+    </div>
+          <div class="user-info">
+            <span class="user-name">Admin User</span>
+            <span class="user-role">Administrator</span>
+  </div>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Dashboard Container -->
+  <div class="dashboard-container">
+    <!-- Enhanced Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-avatar-wrapper">
+          <div class="sidebar-avatar">
+            <img src="https://ui-avatars.com/api/?name=Ailexity&background=6e00ff&color=fff&size=40" alt="Company Avatar">
+      </div>
+          <div class="sidebar-company-info">
+            <span class="sidebar-company">Ailexity</span>
+            <span class="sidebar-status">Online</span>
+          </div>
+        </div>
+      </div>
+      
+      <nav class="sidebar-nav">
+        <div class="nav-section">
+          <h3 class="nav-section-title">Main</h3>
+          <ul class="sidebar-list">
+            <li class="sidebar-item sidebar-dashboard-parent active">
+              <div class="sidebar-item-content">
+                <span class="sidebar-icon">
+                  <i class="fas fa-tachometer-alt"></i>
+                </span>
+                <span class="sidebar-label">Dashboard</span>
+                <span class="sidebar-arrow">
+                  <i class="fas fa-chevron-right"></i>
+                </span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="nav-section">
+          <h3 class="nav-section-title">Business</h3>
+          <ul class="sidebar-list">
+            <li class="sidebar-item sidebar-sales-parent">
+              <div class="sidebar-item-content">
+                <span class="sidebar-icon">
+                  <i class="fas fa-chart-line"></i>
+                </span>
+            <span class="sidebar-label">Sales</span>
+                <span class="sidebar-arrow">
+                  <i class="fas fa-chevron-right"></i>
+                </span>
+              </div>
+          </li>
+            <li class="sidebar-item sidebar-purchases-parent">
+              <div class="sidebar-item-content">
+                <span class="sidebar-icon">
+                  <i class="fas fa-shopping-cart"></i>
+                </span>
+                <span class="sidebar-label">Purchases</span>
+                <span class="sidebar-arrow">
+                  <i class="fas fa-chevron-right"></i>
+                </span>
+              </div>
+            </li>
+            <li class="sidebar-item sidebar-salescrm-parent">
+              <div class="sidebar-item-content">
+                <span class="sidebar-icon">
+                  <i class="fas fa-users"></i>
+                </span>
+                <span class="sidebar-label">Sales CRM</span>
+                <span class="sidebar-arrow">
+                  <i class="fas fa-chevron-right"></i>
+                </span>
+              </div>
+            </li>
+        </ul>
+        </div>
+
+        <div class="nav-section">
+          <h3 class="nav-section-title">Operations</h3>
+          <ul class="sidebar-list">
+            <li class="sidebar-item sidebar-workflows-parent">
+              <div class="sidebar-item-content">
+                <span class="sidebar-icon">
+                  <i class="fas fa-project-diagram"></i>
+                </span>
+                <span class="sidebar-label">Workflows</span>
+                <span class="sidebar-arrow">
+                  <i class="fas fa-chevron-right"></i>
+                </span>
+              </div>
+            </li>
+            <li class="sidebar-item sidebar-bankpayments-parent">
+              <div class="sidebar-item-content">
+                <span class="sidebar-icon">
+                  <i class="fas fa-university"></i>
+                </span>
+                <span class="sidebar-label">Bank & Payments</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="nav-section">
+          <h3 class="nav-section-title">Management</h3>
+          <ul class="sidebar-list">
+            <li class="sidebar-item sidebar-profile-parent">
+              <div class="sidebar-item-content">
+                <span class="sidebar-icon">
+                  <i class="fas fa-user"></i>
+                </span>
+                <span class="sidebar-label">Profile</span>
+                <span class="sidebar-arrow">
+                  <i class="fas fa-chevron-right"></i>
+                </span>
+              </div>
+            </li>
+            <li class="sidebar-item sidebar-manageteam-parent">
+              <div class="sidebar-item-content">
+                <span class="sidebar-icon">
+                  <i class="fas fa-user-friends"></i>
+                </span>
+                <span class="sidebar-label">Manage Team</span>
+                <span class="sidebar-arrow">
+                  <i class="fas fa-chevron-right"></i>
+                </span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="nav-section">
+          <h3 class="nav-section-title">Tools</h3>
+          <ul class="sidebar-list">
+            <li class="sidebar-item sidebar-greetings-parent">
+              <div class="sidebar-item-content">
+                <span class="sidebar-icon">
+                  <i class="fas fa-envelope"></i>
+                </span>
+                <span class="sidebar-label">Greetings</span>
+              </div>
+            </li>
+            <li class="sidebar-item sidebar-businesssettings-parent">
+              <div class="sidebar-item-content">
+                <span class="sidebar-icon">
+                  <i class="fas fa-cog"></i>
+                </span>
+                <span class="sidebar-label">Business Settings</span>
+              </div>
+            </li>
+            <li class="sidebar-item sidebar-aichatbot-parent">
+              <div class="sidebar-item-content">
+                <span class="sidebar-icon">
+                  <i class="fas fa-robot"></i>
+                </span>
+                <span class="sidebar-label">AI Chatbot</span>
+              </div>
+            </li>
+            <!-- Customer Management Sidebar Item -->
+            <li class="sidebar-item sidebar-customermanagement-parent">
+              <div class="sidebar-item-content">
+                <span class="sidebar-icon">
+                  <i class="fas fa-users-cog"></i>
+                </span>
+                <span class="sidebar-label">Customer Management</span>
+              </div>
+            </li>
+        </ul>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Enhanced Main Content -->
+    <main class="main-content">
+      <!-- Welcome Section -->
+      <section class="welcome-section">
+        <div class="welcome-content">
+          <div class="welcome-text">
+            <h1 class="welcome-title">Welcome back, Admin! 👋</h1>
+            <p class="welcome-subtitle">Here's what's happening with your business today.</p>
+        </div>
+          <div class="welcome-actions">
+            <button class="btn btn-primary">
+              <i class="fas fa-plus"></i>
+              Create New
+            </button>
+            <button class="btn btn-secondary">
+              <i class="fas fa-download"></i>
+              Export Report
+            </button>
+        </div>
+        </div>
+      </section>
+
+      <!-- Customer Management Section (initially hidden) -->
+      <section id="customer-management-section" class="customer-management-section" style="display:none;">
+        <div class="customer-management-header">
+          <span class="breadcrumb">Ailexity &gt; Customer Management</span>
+          <h2>Customer Management</h2>
+          <button id="add-customer-btn" class="btn btn-primary" style="margin-left:auto;">Add Customer</button>
+        </div>
+        <div class="customer-list-wrapper">
+          <table class="customer-list-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Company</th>
+                <th>Status</th>
+                <th>Notes</th>
+                <th style="text-align:center;">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="customer-table-body">
+              <!-- Example row, replace with dynamic content later -->
+              <tr>
+                <td>John Doe</td>
+                <td>john@example.com</td>
+                <td>+1 234 567 890</td>
+                <td>Acme Corp</td>
+                <td>Active</td>
+                <td>VIP customer</td>
+                <td style="text-align:center;">
+                  <button class="view-history-btn" title="View"><i class="fas fa-eye"></i></button>
+                  <button class="edit-customer-btn" title="Edit"><i class="fas fa-pen"></i></button>
+                  <button class="delete-customer-btn" title="Delete"><i class="fas fa-trash"></i></button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Customer Modal (Add/Edit) -->
+        <div id="customer-modal" class="modal" style="display:none;">
+          <div class="modal-content">
+            <span id="close-customer-modal" class="modal-close-btn">&times;</span>
+            <h2 id="customer-modal-title">Add Customer</h2>
+            <form id="customer-form">
+              <div class="form-group">
+                <label for="customer-name">Name</label>
+                <input type="text" id="customer-name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="customer-email">Email</label>
+                <input type="email" id="customer-email" name="email" required />
+              </div>
+              <div class="form-group">
+                <label for="customer-phone">Phone</label>
+                <input type="text" id="customer-phone" name="phone" required />
+              </div>
+              <div class="form-group">
+                <label for="customer-company">Company</label>
+                <input type="text" id="customer-company" name="company" />
+              </div>
+              <div class="form-group">
+                <label for="customer-status">Status</label>
+                <select id="customer-status" name="status">
+                  <option value="Active">Active</option>
+                  <option value="Inactive">Inactive</option>
+                  <option value="Prospect">Prospect</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="customer-notes">Notes</label>
+                <textarea id="customer-notes" name="notes"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" id="save-customer-btn">Save</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+  <div id="clients-section" class="clients-section" style="display:none;">
+    <div class="clients-header">
+      <div>
+        <span class="breadcrumb">Ailexity &gt; Your Clients</span>
+        <h2>Your Clients</h2>
+      </div>
+      <button class="add-client-btn">+ Add Client</button>
+    </div>
+    <div class="clients-filters">
+      <span class="tab active">Active Clients</span>
+      <span class="tab">Archived Clients</span>
+      <button class="download-btn">Download CSV</button>
+      <input class="search-input" type="text" placeholder="Search Clients" />
+      <button class="show-hide-btn">Show/Hide Columns</button>
+    </div>
+    <div class="clients-table-wrapper">
+      <table class="clients-table">
+        <thead>
+          <tr>
+            <th></th>
+            <th>Logo</th>
+            <th>Name &#x25BC;</th>
+            <th>Select Clients/Prospects &#x25BC;</th>
+            <th>Industry &#x25BC;</th>
+            <th>Added to Portfolio</th>
+            <th>Reviews</th>
+            <th>Last document sent &#x25BC;</th>
+            <th>Phone &#x25BC;</th>
+            <th>Email &#x25BC;</th>
+            <th>Country &#x25BC;</th>
+            <th>Last Communication Date &#x25B2;</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td colspan="12" class="no-data">
+              <div class="no-data-icon">📂</div>
+              <div>No Data</div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div id="vendors-leads-section" class="vendors-leads-section" style="display:none;">
+    <div class="vendors-leads-header">
+      <div>
+        <span class="breadcrumb">Ailexity &gt; Your Vendors & Leads</span>
+        <h2>Your Vendors & Leads</h2>
+      </div>
+      <button class="add-vendor-lead-btn">+ Add Vendor/Lead</button>
+    </div>
+    <div class="vendors-leads-filters">
+      <span class="tab active">Active Vendors</span>
+      <span class="tab">Active Leads</span>
+      <span class="tab">Archived Vendors</span>
+      <span class="tab">Archived Leads</span>
+      <button class="download-btn">Download CSV</button>
+      <input class="search-input" type="text" placeholder="Search Vendors & Leads" />
+      <button class="show-hide-btn">Show/Hide Columns</button>
+    </div>
+    <div class="vendors-leads-table-wrapper">
+      <table class="vendors-leads-table">
+        <thead>
+          <tr>
+            <th></th>
+            <th>Logo</th>
+            <th>Name &#x25BC;</th>
+            <th>Type &#x25BC;</th>
+            <th>Industry &#x25BC;</th>
+            <th>Added to Portfolio</th>
+            <th>Reviews</th>
+            <th>Last document received &#x25BC;</th>
+            <th>Phone &#x25BC;</th>
+            <th>Email &#x25BC;</th>
+            <th>Country &#x25BC;</th>
+            <th>Last Communication Date &#x25B2;</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td colspan="12" class="no-data">
+              <div class="no-data-icon">📂</div>
+              <div>No Data</div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+        <div id="vendors-suppliers-section" class="vendors-suppliers-section" style="display:none;">
+        <div class="vendors-suppliers-header">
+          <div>
+            <span class="breadcrumb">Ailexity &gt; Your Vendors & Suppliers</span>
+            <h2>Your Vendors & Suppliers</h2>
+          </div>
+          <button class="add-vendor-supplier-btn">+ Add Vendor/Supplier</button>
+        </div>
+        <div class="vendors-suppliers-filters">
+          <span class="tab active">Active Vendors</span>
+          <span class="tab">Active Suppliers</span>
+          <span class="tab">Archived Vendors</span>
+          <span class="tab">Archived Suppliers</span>
+          <button class="download-btn">Download CSV</button>
+          <input class="search-input" type="text" placeholder="Search Vendors & Suppliers" />
+          <button class="show-hide-btn">Show/Hide Columns</button>
+        </div>
+        <div class="vendors-suppliers-table-wrapper">
+          <table class="vendors-suppliers-table">
+            <thead>
+              <tr>
+                <th></th>
+                <th>Logo</th>
+                <th>Name &#x25BC;</th>
+                <th>Type &#x25BC;</th>
+                <th>Industry &#x25BC;</th>
+                <th>Added to Portfolio</th>
+                <th>Reviews</th>
+                <th>Last document received &#x25BC;</th>
+                <th>Phone &#x25BC;</th>
+                <th>Email &#x25BC;</th>
+                <th>Country &#x25BC;</th>
+                <th>Last Communication Date &#x25B2;</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td colspan="12" class="no-data">
+                  <div class="no-data-icon">📂</div>
+                  <div>No Data</div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Purchases and Expenses Section -->
+      <div id="purchases-expenses-section" class="purchases-expenses-section" style="display:none;">
+        <form class="quotation-create-card">
+          <div class="quotation-header">
+            <div>
+              <div class="quotation-title">
+                Purchase & Expense <i class="fas fa-pen" style="font-size:1rem; color:#aaa; cursor:pointer;"></i>
+              </div>
+              <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add Subtitle <span style="font-size:1rem;">🧡</span></a>
+            </div>
+            <div class="quotation-logo-upload">
+              <i class="fas fa-image" style="font-size:2rem; color:#bdbdbd;"></i><br>
+              Add Business Logo<br>
+              <span style="font-size:0.9em;">Resolution up to 1080×1080px.<br>PNG or JPEG file.</span>
+            </div>
+          </div>
+
+          <div class="quotation-fields-row">
+            <div class="quotation-fields-col">
+              <label>Purchase No*</label>
+              <input type="text" value="PUR0001" />
+              <label>Purchase Date*</label>
+              <input type="date" value="2025-07-04" />
+              <label>Due Date</label>
+              <input type="date" value="2025-07-19" />
+              <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add More Fields</a>
+            </div>
+            <div style="flex:2; min-width:320px; display:flex; gap:2rem;">
+              <div class="quotation-card" style="flex:1;">
+                <div class="quotation-card-title">Purchase From <span style="color:#888; font-weight:400;">Vendor Details</span></div>
+                <select><option>Select a Vendor</option></select>
+                <div class="quotation-card-details" style="text-align:center; margin-top:1.2rem;">
+                  Select Vendor from the list<br>OR<br>
+                  <button type="button" class="btn btn-primary" style="margin-top:0.7rem;">Add New Vendor</button>
+                </div>
+              </div>
+              <div class="quotation-card" style="flex:1;">
+                <div class="quotation-card-title">Purchase For <span style="color:#888; font-weight:400;">Your Details</span></div>
+                <select><option>Ailexity</option></select>
+                <div class="quotation-card-details">
+                  <div style="font-weight:600; margin-bottom:0.2rem;">Business details <a href="#" style="font-size:0.95em; color:#6e00ff; float:right;">Edit</a></div>
+                  <div>Business Name <b>Ailexity</b></div>
+                  <div>Address <b>Karnataka, India</b></div>
+                  <div>GSTIN <b>29ABCDE1234F1Z5</b></div>
+                  <div>PAN <b>ABCDE1234F</b></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quotation-additional">
+            <label><input type="checkbox"> Add Shipping Details</label>
+          </div>
+
+          <div class="quotation-options-row">
+            <button type="button" class="btn btn-outline">+ Add GST</button>
+            <select><option>Indian Rupee(INR, ₹)</option></select>
+            <button type="button" class="btn btn-outline">123 Number and Currency Format</button>
+            <button type="button" class="btn btn-outline">Edit Columns/Formulas</button>
+          </div>
+
+          <div class="quotation-table-wrapper">
+            <table class="quotation-table">
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Quantity</th>
+                  <th>Rate</th>
+                  <th>Amount</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <input type="text" placeholder="Name/SKU Id (Required)" />
+                    <div class="quotation-table-options">
+                      <label><input type="checkbox"> Add Description</label>
+                      <label><input type="checkbox"> Add Thumbnail</label>
+                      <label><input type="checkbox"> Add Unit</label>
+                      <select><option>Product</option></select>
+                    </div>
+                  </td>
+                  <td><input type="number" value="1"></td>
+                  <td>₹ 1</td>
+                  <td style="font-weight:600;">₹1.00</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="quotation-table-options">
+              <button type="button" class="btn btn-outline">Add New Line</button>
+              <button type="button" class="btn btn-outline">Add New Group <span style="font-size:1.1em;">🧡</span></button>
+            </div>
+          </div>
+
+          <div class="quotation-fields-row">
+            <div class="quotation-fields-col" style="flex:1; min-width:220px;">
+              <div class="quotation-actions-row">
+                <a href="#" class="btn btn-outline"><i class="fas fa-percent"></i> Add Discounts/Additional Charges</a>
+                <a href="#" class="btn btn-outline"><i class="fas fa-eye-slash"></i> Hide Totals</a>
+                <label style="color:#888;"><input type="checkbox"> Summarise Total Quantity</label>
+              </div>
+              <div class="quotation-card">
+                <div style="font-weight:700; font-size:1.2rem; margin-bottom:0.5em;">Total (INR) <span style="font-weight:400; font-size:1.1rem;">₹1.00</span></div>
+                <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add More Fields</a>
+                <a href="#" class="quotation-subtitle-link"><i class="fas fa-eye"></i> Show Total In Words</a>
+              </div>
+              <div class="quotation-actions-row">
+                <button type="button" class="btn btn-outline">Add Terms & Conditions</button>
+                <button type="button" class="btn btn-outline">Add Notes</button>
+                <button type="button" class="btn btn-outline">Add Attachments</button>
+                <button type="button" class="btn btn-outline">Add Additional Info</button>
+                <button type="button" class="btn btn-outline">Add Contact Details</button>
+                <button type="button" class="btn btn-outline">Add Signature</button>
+              </div>
+            </div>
+            <div class="quotation-fields-col" style="flex:1; min-width:220px;">
+              <div class="quotation-advanced">
+                <div style="font-weight:600; margin-bottom:0.5em;">Advanced options</div>
+                <label>Display unit as</label>
+                <select>
+                  <option>Merge with quantity</option>
+                  <option>Show separately</option>
+                </select>
+                <label>Show tax summary in purchase</label>
+                <select>
+                  <option>Do not show</option>
+                  <option>Show at bottom</option>
+                </select>
+                <label><input type="checkbox" checked> Hide place/country of supply</label>
+                <label><input type="checkbox"> Add original images in line items</label>
+                <label><input type="checkbox"> Show thumbnails in separate column</label>
+                <label><input type="checkbox"> Show description in full width</label>
+                <label><input type="checkbox"> Hide subtotal for group items</label>
+                <label><input type="checkbox"> Show SKU in Purchase</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="quotation-footer">
+            <button type="button" class="btn btn-outline">Save As Draft</button>
+            <button type="submit" class="btn btn-primary">Save & Continue</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Purchase Orders Section -->
+      <div id="purchase-orders-section" class="purchase-orders-section" style="display:none;">
+        <form class="quotation-create-card">
+          <div class="quotation-header">
+            <div>
+              <div class="quotation-title">
+                Purchase Order <i class="fas fa-pen" style="font-size:1rem; color:#aaa; cursor:pointer;"></i>
+              </div>
+              <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add Subtitle <span style="font-size:1rem;">🧡</span></a>
+            </div>
+            <div class="quotation-logo-upload">
+              <i class="fas fa-image" style="font-size:2rem; color:#bdbdbd;"></i><br>
+              Add Business Logo<br>
+              <span style="font-size:0.9em;">Resolution up to 1080×1080px.<br>PNG or JPEG file.</span>
+            </div>
+          </div>
+
+          <div class="quotation-fields-row">
+            <div class="quotation-fields-col">
+              <label>Purchase Order No*</label>
+              <input type="text" value="PO0001" />
+              <label>Order Date*</label>
+              <input type="date" value="2025-07-04" />
+              <label>Expected Delivery</label>
+              <input type="date" value="2025-07-19" />
+              <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add More Fields</a>
+            </div>
+            <div style="flex:2; min-width:320px; display:flex; gap:2rem;">
+              <div class="quotation-card" style="flex:1;">
+                <div class="quotation-card-title">Order From <span style="color:#888; font-weight:400;">Vendor Details</span></div>
+                <select><option>Select a Vendor</option></select>
+                <div class="quotation-card-details" style="text-align:center; margin-top:1.2rem;">
+                  Select Vendor from the list<br>OR<br>
+                  <button type="button" class="btn btn-primary" style="margin-top:0.7rem;">Add New Vendor</button>
+                </div>
+              </div>
+              <div class="quotation-card" style="flex:1;">
+                <div class="quotation-card-title">Order For <span style="color:#888; font-weight:400;">Your Details</span></div>
+                <select><option>Ailexity</option></select>
+                <div class="quotation-card-details">
+                  <div style="font-weight:600; margin-bottom:0.2rem;">Business details <a href="#" style="font-size:0.95em; color:#6e00ff; float:right;">Edit</a></div>
+                  <div>Business Name <b>Ailexity</b></div>
+                  <div>Address <b>Karnataka, India</b></div>
+                  <div>GSTIN <b>29ABCDE1234F1Z5</b></div>
+                  <div>PAN <b>ABCDE1234F</b></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quotation-additional">
+            <label><input type="checkbox"> Add Shipping Details</label>
+          </div>
+
+          <div class="quotation-options-row">
+            <button type="button" class="btn btn-outline">+ Add GST</button>
+            <select><option>Indian Rupee(INR, ₹)</option></select>
+            <button type="button" class="btn btn-outline">123 Number and Currency Format</button>
+            <button type="button" class="btn btn-outline">Edit Columns/Formulas</button>
+          </div>
+
+          <div class="quotation-table-wrapper">
+            <table class="quotation-table">
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Quantity</th>
+                  <th>Rate</th>
+                  <th>Amount</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <input type="text" placeholder="Name/SKU Id (Required)" />
+                    <div class="quotation-table-options">
+                      <label><input type="checkbox"> Add Description</label>
+                      <label><input type="checkbox"> Add Thumbnail</label>
+                      <label><input type="checkbox"> Add Unit</label>
+                      <select><option>Product</option></select>
+                    </div>
+                  </td>
+                  <td><input type="number" value="1"></td>
+                  <td>₹ 1</td>
+                  <td style="font-weight:600;">₹1.00</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="quotation-table-options">
+              <button type="button" class="btn btn-outline">Add New Line</button>
+              <button type="button" class="btn btn-outline">Add New Group <span style="font-size:1.1em;">🧡</span></button>
+            </div>
+          </div>
+
+          <div class="quotation-fields-row">
+            <div class="quotation-fields-col" style="flex:1; min-width:220px;">
+              <div class="quotation-actions-row">
+                <a href="#" class="btn btn-outline"><i class="fas fa-percent"></i> Add Discounts/Additional Charges</a>
+                <a href="#" class="btn btn-outline"><i class="fas fa-eye-slash"></i> Hide Totals</a>
+                <label style="color:#888;"><input type="checkbox"> Summarise Total Quantity</label>
+              </div>
+              <div class="quotation-card">
+                <div style="font-weight:700; font-size:1.2rem; margin-bottom:0.5em;">Total (INR) <span style="font-weight:400; font-size:1.1rem;">₹1.00</span></div>
+                <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add More Fields</a>
+                <a href="#" class="quotation-subtitle-link"><i class="fas fa-eye"></i> Show Total In Words</a>
+              </div>
+              <div class="quotation-actions-row">
+                <button type="button" class="btn btn-outline">Add Terms & Conditions</button>
+                <button type="button" class="btn btn-outline">Add Notes</button>
+                <button type="button" class="btn btn-outline">Add Attachments</button>
+                <button type="button" class="btn btn-outline">Add Additional Info</button>
+                <button type="button" class="btn btn-outline">Add Contact Details</button>
+                <button type="button" class="btn btn-outline">Add Signature</button>
+              </div>
+            </div>
+            <div class="quotation-fields-col" style="flex:1; min-width:220px;">
+              <div class="quotation-advanced">
+                <div style="font-weight:600; margin-bottom:0.5em;">Advanced options</div>
+                <label>Display unit as</label>
+                <select>
+                  <option>Merge with quantity</option>
+                  <option>Show separately</option>
+                </select>
+                <label>Show tax summary in order</label>
+                <select>
+                  <option>Do not show</option>
+                  <option>Show at bottom</option>
+                </select>
+                <label><input type="checkbox" checked> Hide place/country of supply</label>
+                <label><input type="checkbox"> Add original images in line items</label>
+                <label><input type="checkbox"> Show thumbnails in separate column</label>
+                <label><input type="checkbox"> Show description in full width</label>
+                <label><input type="checkbox"> Hide subtotal for group items</label>
+                <label><input type="checkbox"> Show SKU in Order</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="quotation-footer">
+            <button type="button" class="btn btn-outline">Save As Draft</button>
+            <button type="submit" class="btn btn-primary">Save & Continue</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Debit Notes Section -->
+      <div id="debit-notes-section" class="debit-notes-section" style="display:none;">
+        <form class="quotation-create-card">
+          <div class="quotation-header">
+            <div>
+              <div class="quotation-title">
+                Debit Note <i class="fas fa-pen" style="font-size:1rem; color:#aaa; cursor:pointer;"></i>
+              </div>
+              <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add Subtitle <span style="font-size:1rem;">🧡</span></a>
+            </div>
+            <div class="quotation-logo-upload">
+              <i class="fas fa-image" style="font-size:2rem; color:#bdbdbd;"></i><br>
+              Add Business Logo<br>
+              <span style="font-size:0.9em;">Resolution up to 1080×1080px.<br>PNG or JPEG file.</span>
+            </div>
+          </div>
+
+          <div class="quotation-fields-row">
+            <div class="quotation-fields-col">
+              <label>Debit Note No*</label>
+              <input type="text" value="DN0001" />
+              <label>Note Date*</label>
+              <input type="date" value="2025-07-04" />
+              <label>Reference Date</label>
+              <input type="date" value="2025-07-19" />
+              <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add More Fields</a>
+            </div>
+            <div style="flex:2; min-width:320px; display:flex; gap:2rem;">
+              <div class="quotation-card" style="flex:1;">
+                <div class="quotation-card-title">Note From <span style="color:#888; font-weight:400;">Vendor Details</span></div>
+                <select><option>Select a Vendor</option></select>
+                <div class="quotation-card-details" style="text-align:center; margin-top:1.2rem;">
+                  Select Vendor from the list<br>OR<br>
+                  <button type="button" class="btn btn-primary" style="margin-top:0.7rem;">Add New Vendor</button>
+                </div>
+              </div>
+              <div class="quotation-card" style="flex:1;">
+                <div class="quotation-card-title">Note For <span style="color:#888; font-weight:400;">Your Details</span></div>
+                <select><option>Ailexity</option></select>
+                <div class="quotation-card-details">
+                  <div style="font-weight:600; margin-bottom:0.2rem;">Business details <a href="#" style="font-size:0.95em; color:#6e00ff; float:right;">Edit</a></div>
+                  <div>Business Name <b>Ailexity</b></div>
+                  <div>Address <b>Karnataka, India</b></div>
+                  <div>GSTIN <b>29ABCDE1234F1Z5</b></div>
+                  <div>PAN <b>ABCDE1234F</b></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quotation-additional">
+            <label><input type="checkbox"> Add Shipping Details</label>
+          </div>
+
+          <div class="quotation-options-row">
+            <button type="button" class="btn btn-outline">+ Add GST</button>
+            <select><option>Indian Rupee(INR, ₹)</option></select>
+            <button type="button" class="btn btn-outline">123 Number and Currency Format</button>
+            <button type="button" class="btn btn-outline">Edit Columns/Formulas</button>
+          </div>
+
+          <div class="quotation-table-wrapper">
+            <table class="quotation-table">
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Quantity</th>
+                  <th>Rate</th>
+                  <th>Amount</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <input type="text" placeholder="Name/SKU Id (Required)" />
+                    <div class="quotation-table-options">
+                      <label><input type="checkbox"> Add Description</label>
+                      <label><input type="checkbox"> Add Thumbnail</label>
+                      <label><input type="checkbox"> Add Unit</label>
+                      <select><option>Product</option></select>
+                    </div>
+                  </td>
+                  <td><input type="number" value="1"></td>
+                  <td>₹ 1</td>
+                  <td style="font-weight:600;">₹1.00</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="quotation-table-options">
+              <button type="button" class="btn btn-outline">Add New Line</button>
+              <button type="button" class="btn btn-outline">Add New Group <span style="font-size:1.1em;">🧡</span></button>
+            </div>
+          </div>
+
+          <div class="quotation-fields-row">
+            <div class="quotation-fields-col" style="flex:1; min-width:220px;">
+              <div class="quotation-actions-row">
+                <a href="#" class="btn btn-outline"><i class="fas fa-percent"></i> Add Discounts/Additional Charges</a>
+                <a href="#" class="btn btn-outline"><i class="fas fa-eye-slash"></i> Hide Totals</a>
+                <label style="color:#888;"><input type="checkbox"> Summarise Total Quantity</label>
+              </div>
+              <div class="quotation-card">
+                <div style="font-weight:700; font-size:1.2rem; margin-bottom:0.5em;">Total (INR) <span style="font-weight:400; font-size:1.1rem;">₹1.00</span></div>
+                <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add More Fields</a>
+                <a href="#" class="quotation-subtitle-link"><i class="fas fa-eye"></i> Show Total In Words</a>
+              </div>
+              <div class="quotation-actions-row">
+                <button type="button" class="btn btn-outline">Add Terms & Conditions</button>
+                <button type="button" class="btn btn-outline">Add Notes</button>
+                <button type="button" class="btn btn-outline">Add Attachments</button>
+                <button type="button" class="btn btn-outline">Add Additional Info</button>
+                <button type="button" class="btn btn-outline">Add Contact Details</button>
+                <button type="button" class="btn btn-outline">Add Signature</button>
+              </div>
+            </div>
+            <div class="quotation-fields-col" style="flex:1; min-width:220px;">
+              <div class="quotation-advanced">
+                <div style="font-weight:600; margin-bottom:0.5em;">Advanced options</div>
+                <label>Display unit as</label>
+                <select>
+                  <option>Merge with quantity</option>
+                  <option>Show separately</option>
+                </select>
+                <label>Show tax summary in note</label>
+                <select>
+                  <option>Do not show</option>
+                  <option>Show at bottom</option>
+                </select>
+                <label><input type="checkbox" checked> Hide place/country of supply</label>
+                <label><input type="checkbox"> Add original images in line items</label>
+                <label><input type="checkbox"> Show thumbnails in separate column</label>
+                <label><input type="checkbox"> Show description in full width</label>
+                <label><input type="checkbox"> Hide subtotal for group items</label>
+                <label><input type="checkbox"> Show SKU in Note</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="quotation-footer">
+            <button type="button" class="btn btn-outline">Save As Draft</button>
+            <button type="submit" class="btn btn-primary">Save & Continue</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Payout Receipts Section -->
+      <div id="payout-receipts-section" class="payout-receipts-section" style="display:none;">
+        <div class="payout-receipt-create-header" style="padding:2.5rem 0 1.5rem 0; max-width:1200px; margin:0 auto;">
+          <div style="display:flex; align-items:center; gap:1.2rem;">
+            <button class="back-btn" style="background:none; border:none; font-size:1.5rem; cursor:pointer; color:#222; margin-right:0.5rem;">&#8592;</button>
+            <div style="display:flex; flex-direction:column;">
+              <div style="color:#64748b; font-size:1rem; margin-bottom:0.2rem;">
+                Dashboard &nbsp; &gt; &nbsp; Payout Receipts &nbsp; &gt;
+              </div>
+              <h2 style="font-size:2rem; font-weight:600; color:#18181b; margin:0;">New Payout Receipt <span style="font-size:1.2rem;">✨</span></h2>
+            </div>
+          </div>
+        </div>
+        <div class="payout-receipt-steps" style="max-width:900px; margin:0 auto; display:flex; flex-direction:column; gap:2rem;">
+          <div class="payout-receipt-step" id="payout-step1-header" style="background:#fff; border-radius:14px; box-shadow:0 2px 12px rgba(30,0,60,0.04); padding:1.5rem 2rem; font-size:1.35rem; font-weight:500; display:flex; align-items:center; justify-content:space-between; cursor:pointer;">
+            <span>1. Select Vendor</span>
+            <i class="fas fa-chevron-up" style="font-size:1.3rem; color:#222;"></i>
+          </div>
+          <div id="payout-step1-content" class="payout-receipt-step-content" style="background:#fff; border-radius:0 0 14px 14px; box-shadow:0 2px 12px rgba(30,0,60,0.04); border-top:1px solid #f3f4f6; padding:2rem 2rem 1.5rem 2rem; margin-top:-2rem; margin-bottom:2rem; display:none;">
+            <form style="display:flex; flex-wrap:wrap; gap:2.5rem; align-items:flex-end;">
+              <div style="flex:1; min-width:200px;">
+                <label style="font-size:1.08rem; font-weight:500; color:#222;">Payout Receipt No<span style="color:#e10098;">*</span></label>
+                <div style="margin-top:0.5rem; font-size:1.1rem; color:#18181b;">P00001</div>
+                <hr style="margin:0.7rem 0 0 0; border:none; border-bottom:1.5px solid #f3f4f6;">
+              </div>
+              <div style="flex:1; min-width:200px;">
+                <label style="font-size:1.08rem; font-weight:500; color:#222;">Payout Made To<span style="color:#e10098;">*</span></label>
+                <select style="margin-top:0.5rem; font-size:1.1rem; color:#18181b; width:100%; border:none; background:transparent; border-bottom:1.5px solid #f3f4f6; padding-bottom:0.2rem;">
+                  <option>Select...</option>
+                  <option>Vendor A</option>
+                  <option>Vendor B</option>
+                </select>
+              </div>
+              <div style="flex:1; min-width:200px;">
+                <label style="font-size:1.08rem; font-weight:500; color:#222;">Currency<span style="color:#e10098;">*</span></label>
+                <div style="margin-top:0.5rem; font-size:1.1rem; color:#18181b;">INR</div>
+                <hr style="margin:0.7rem 0 0 0; border:none; border-bottom:1.5px solid #f3f4f6;">
+              </div>
+              <div style="flex:1; min-width:200px;">
+                <label style="font-size:1.08rem; font-weight:500; color:#222;">Payout Date<span style="color:#e10098;">*</span></label>
+                <div style="display:flex; align-items:center; gap:0.5rem; margin-top:0.5rem;">
+                  <span style="font-size:1.1rem; color:#18181b;">Jul 04, 2025</span>
+                  <i class="fas fa-calendar-alt" style="color:#b0a7c3; font-size:1.1rem;"></i>
+                </div>
+                <hr style="margin:0.7rem 0 0 0; border:none; border-bottom:1.5px solid #f3f4f6;">
+              </div>
+            </form>
+            <button class="btn btn-primary" style="margin-top:2rem; background:#c4a7ef; color:#fff; font-size:1.1rem; min-width:120px;">Continue</button>
+          </div>
+          <div class="payout-receipt-step" id="payout-step2-header" style="background:#fff; border-radius:14px; box-shadow:0 2px 12px rgba(30,0,60,0.04); padding:1.5rem 2rem; font-size:1.35rem; font-weight:500; display:flex; align-items:center; justify-content:space-between; cursor:pointer;">
+            <span>2. Add Payout Records</span>
+            <i class="fas fa-chevron-down" style="font-size:1.3rem; color:#222;"></i>
+          </div>
+          <div id="payout-step2-content" class="payout-receipt-step-content" style="display:none;">
+            <button id="add-payout-record-btn" class="btn btn-primary" style="background:#7c3aed; color:#fff; font-size:1.08rem; min-width:180px; margin-bottom:1.5rem;">+ Add Payout Record</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="quotations-section" class="quotations-section" style="display:none;">
+        <div class="quotations-card" style="max-width: 520px; margin: 2rem auto; background: #fff; border-radius: 16px; box-shadow: 0 4px 24px rgba(30,0,60,0.07); padding: 2.5rem 2rem; text-align: center;">
+          <h2 style="font-size:2rem; font-weight:700; margin-bottom:1rem; color:#18181b;">Quotations & Estimates</h2>
+          <p style="color:#444; font-size:1.08rem; margin-bottom:2rem; line-height:1.6;">Create Professional Quotations With Customisable Templates. 1-click Share via PDF, Print, or Link over WhatsApp or Email. Track When Clients View Your Quotations. And more...</p>
+          <div style="background:#f5f7fa; border-radius:14px; margin-bottom:2rem; padding:1.5rem 0; display:flex; align-items:center; justify-content:center; min-height:180px;">
+            <!-- Illustration Placeholder -->
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Quotation Illustration" style="height:110px; width:auto; opacity:0.9;">
+          </div>
+          <button class="btn btn-primary" style="width:100%; font-size:1.1rem; margin-bottom:1.2rem;">Create First Quotation</button>
+          <div>
+            <a href="#" style="color:#6e00ff; font-weight:600; text-decoration:none; font-size:1.08rem; display:inline-flex; align-items:center; gap:0.5rem;">
+              <i class="fas fa-upload" style="font-size:1.1rem;"></i> Upload Quotations
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div id="invoices-section" class="invoices-section" style="display:none;">
+        <div class="invoices-card" style="max-width: 520px; margin: 2rem auto; background: #fff; border-radius: 16px; box-shadow: 0 4px 24px rgba(30,0,60,0.07); padding: 2.5rem 2rem; text-align: center;">
+          <h2 style="font-size:2rem; font-weight:700; margin-bottom:1rem; color:#18181b;">Invoices</h2>
+          <p style="color:#444; font-size:1.08rem; margin-bottom:2rem; line-height:1.6;">Create Professional Invoices With Customisable Templates. 1-click Share via PDF, Print, or Link over WhatsApp or Email. Track When Clients View Your Invoices. And more...</p>
+          <div style="background:#f5f7fa; border-radius:14px; margin-bottom:2rem; padding:1.5rem 0; display:flex; align-items:center; justify-content:center; min-height:180px;">
+            <!-- Illustration Placeholder -->
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Invoice Illustration" style="height:110px; width:auto; opacity:0.9;">
+          </div>
+          <button class="btn btn-primary" style="width:100%; font-size:1.1rem; margin-bottom:1.2rem;">Create First Invoice</button>
+          <div>
+            <a href="#" style="color:#6e00ff; font-weight:600; text-decoration:none; font-size:1.08rem; display:inline-flex; align-items:center; gap:0.5rem;">
+              <i class="fas fa-upload" style="font-size:1.1rem;"></i> Upload Invoices
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div id="payment-receipts-section" class="payment-receipts-section" style="display:none;">
+        <div class="payment-receipts-card" style="max-width: 520px; margin: 2rem auto; background: #fff; border-radius: 16px; box-shadow: 0 4px 24px rgba(30,0,60,0.07); padding: 2.5rem 2rem; text-align: center;">
+          <h2 style="font-size:2rem; font-weight:700; margin-bottom:1rem; color:#18181b;">Payment Receipts</h2>
+          <p style="color:#444; font-size:1.08rem; margin-bottom:2rem; line-height:1.6;">Create, edit and share receipt for the payment received from the clients.</p>
+          <button class="btn btn-primary" style="width:100%; font-size:1.1rem; background:#7c3aed;">Create First Payment Receipt</button>
+        </div>
+      </div>
+
+      <div id="payment-receipt-create-section" class="payment-receipt-create-section" style="display:none;">
+        <div class="payment-receipt-create-header" style="padding:2.5rem 0 1.5rem 0; max-width:1200px; margin:0 auto;">
+          <div style="display:flex; align-items:center; gap:1.2rem;">
+            <button class="back-btn" style="background:none; border:none; font-size:1.5rem; cursor:pointer; color:#222; margin-right:0.5rem;">&#8592;</button>
+            <div style="display:flex; flex-direction:column;">
+              <div style="color:#64748b; font-size:1rem; margin-bottom:0.2rem;">
+                Dashboard &nbsp; &gt; &nbsp; Payment Receipts &nbsp; &gt;
+              </div>
+              <h2 style="font-size:2rem; font-weight:600; color:#18181b; margin:0;">New Payment Receipt <span style="font-size:1.2rem;">✨</span></h2>
+            </div>
+          </div>
+        </div>
+        <div class="payment-receipt-steps" style="max-width:900px; margin:0 auto; display:flex; flex-direction:column; gap:2rem;">
+          <div class="payment-receipt-step" id="step1-header" style="background:#fff; border-radius:14px; box-shadow:0 2px 12px rgba(30,0,60,0.04); padding:1.5rem 2rem; font-size:1.35rem; font-weight:500; display:flex; align-items:center; justify-content:space-between; cursor:pointer;">
+            <span>1. Select Client</span>
+            <i class="fas fa-chevron-up" style="font-size:1.3rem; color:#222;"></i>
+          </div>
+          <div id="step1-content" class="payment-receipt-step-content" style="background:#fff; border-radius:0 0 14px 14px; box-shadow:0 2px 12px rgba(30,0,60,0.04); border-top:1px solid #f3f4f6; padding:2rem 2rem 1.5rem 2rem; margin-top:-2rem; margin-bottom:2rem; display:none;">
+            <form style="display:flex; flex-wrap:wrap; gap:2.5rem; align-items:flex-end;">
+              <div style="flex:1; min-width:200px;">
+                <label style="font-size:1.08rem; font-weight:500; color:#222;">Payment Receipt No<span style="color:#e10098;">*</span></label>
+                <div style="margin-top:0.5rem; font-size:1.1rem; color:#18181b;">A00001</div>
+                <hr style="margin:0.7rem 0 0 0; border:none; border-bottom:1.5px solid #f3f4f6;">
+              </div>
+              <div style="flex:1; min-width:200px;">
+                <label style="font-size:1.08rem; font-weight:500; color:#222;">Payment Received From<span style="color:#e10098;">*</span></label>
+                <select style="margin-top:0.5rem; font-size:1.1rem; color:#18181b; width:100%; border:none; background:transparent; border-bottom:1.5px solid #f3f4f6; padding-bottom:0.2rem;">
+                  <option>Select...</option>
+                  <option>Client A</option>
+                  <option>Client B</option>
+                </select>
+              </div>
+              <div style="flex:1; min-width:200px;">
+                <label style="font-size:1.08rem; font-weight:500; color:#222;">Currency<span style="color:#e10098;">*</span></label>
+                <div style="margin-top:0.5rem; font-size:1.1rem; color:#18181b;">INR</div>
+                <hr style="margin:0.7rem 0 0 0; border:none; border-bottom:1.5px solid #f3f4f6;">
+              </div>
+              <div style="flex:1; min-width:200px;">
+                <label style="font-size:1.08rem; font-weight:500; color:#222;">Receipt Date<span style="color:#e10098;">*</span></label>
+                <div style="display:flex; align-items:center; gap:0.5rem; margin-top:0.5rem;">
+                  <span style="font-size:1.1rem; color:#18181b;">Jul 04, 2025</span>
+                  <i class="fas fa-calendar-alt" style="color:#b0a7c3; font-size:1.1rem;"></i>
+                </div>
+                <hr style="margin:0.7rem 0 0 0; border:none; border-bottom:1.5px solid #f3f4f6;">
+              </div>
+            </form>
+            <button class="btn btn-primary" style="margin-top:2rem; background:#c4a7ef; color:#fff; font-size:1.1rem; min-width:120px;">Continue</button>
+          </div>
+          <div class="payment-receipt-step" id="step2-header" style="background:#fff; border-radius:14px; box-shadow:0 2px 12px rgba(30,0,60,0.04); padding:1.5rem 2rem; font-size:1.35rem; font-weight:500; display:flex; align-items:center; justify-content:space-between; cursor:pointer;">
+            <span>2. Add Payment Records</span>
+            <i class="fas fa-chevron-down" style="font-size:1.3rem; color:#222;"></i>
+          </div>
+          <div id="step2-content" class="payment-receipt-step-content" style="display:none;">
+            <button id="add-payment-record-btn" class="btn btn-primary" style="background:#7c3aed; color:#fff; font-size:1.08rem; min-width:180px; margin-bottom:1.5rem;">+ Add Payment Record</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="quotation-create-section" class="quotation-create-section" style="display:none;">
+        <form class="quotation-create-card">
+          <div class="quotation-header">
+            <div>
+              <div class="quotation-title">
+                Quotation <i class="fas fa-pen" style="font-size:1rem; color:#aaa; cursor:pointer;"></i>
+              </div>
+              <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add Subtitle <span style="font-size:1rem;">🧡</span></a>
+            </div>
+            <div class="quotation-logo-upload">
+              <i class="fas fa-image" style="font-size:2rem; color:#bdbdbd;"></i><br>
+              Add Business Logo<br>
+              <span style="font-size:0.9em;">Resolution up to 1080×1080px.<br>PNG or JPEG file.</span>
+            </div>
+          </div>
+
+          <div class="quotation-fields-row">
+            <div class="quotation-fields-col">
+              <label>Quotation No*</label>
+              <input type="text" value="A00001" />
+              <label>Quotation Date*</label>
+              <input type="date" value="2025-07-04" />
+              <label>Valid Till Date</label>
+              <input type="date" value="2025-07-19" />
+              <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add More Fields</a>
+            </div>
+            <div style="flex:2; min-width:320px; display:flex; gap:2rem;">
+              <div class="quotation-card" style="flex:1;">
+                <div class="quotation-card-title">Quotation From <span style="color:#888; font-weight:400;">Your Details</span></div>
+                <select><option>Ailexity</option></select>
+                <div class="quotation-card-details">
+                  <div style="font-weight:600; margin-bottom:0.2rem;">Business details <a href="#" style="font-size:0.95em; color:#6e00ff; float:right;">Edit</a></div>
+                  <div>Business Name <b>Ailexity</b></div>
+                  <div>Address <b>Karnataka, India</b></div>
+                  <div>GSTIN <b>29ABCDE1234F1Z5</b></div>
+                  <div>PAN <b>ABCDE1234F</b></div>
+                </div>
+              </div>
+              <div class="quotation-card" style="flex:1;">
+                <div class="quotation-card-title">Quotation For <span style="color:#888; font-weight:400;">Client's Details</span></div>
+                <select><option>Select a Client</option></select>
+                <div class="quotation-card-details" style="text-align:center; margin-top:1.2rem;">
+                  Select Client/Business from the list<br>OR<br>
+                  <button type="button" class="btn btn-primary" style="margin-top:0.7rem;">Add New Client</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quotation-additional">
+            <label><input type="checkbox"> Add Shipping Details</label>
+          </div>
+
+          <div class="quotation-options-row">
+            <button type="button" class="btn btn-outline">+ Add GST</button>
+            <select><option>Indian Rupee(INR, ₹)</option></select>
+            <button type="button" class="btn btn-outline">123 Number and Currency Format</button>
+            <button type="button" class="btn btn-outline">Edit Columns/Formulas</button>
+          </div>
+
+          <div class="quotation-table-wrapper">
+            <table class="quotation-table">
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Quantity</th>
+                  <th>Rate</th>
+                  <th>Amount</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <input type="text" placeholder="Name/SKU Id (Required)" />
+                    <div class="quotation-table-options">
+                      <label><input type="checkbox"> Add Description</label>
+                      <label><input type="checkbox"> Add Thumbnail</label>
+                      <label><input type="checkbox"> Add Unit</label>
+                      <select><option>Product</option></select>
+                    </div>
+                  </td>
+                  <td><input type="number" value="1"></td>
+                  <td>₹ 1</td>
+                  <td style="font-weight:600;">₹1.00</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="quotation-table-options">
+              <button type="button" class="btn btn-outline">Add New Line</button>
+              <button type="button" class="btn btn-outline">Add New Group <span style="font-size:1.1em;">🧡</span></button>
+            </div>
+          </div>
+
+          <div class="quotation-fields-row">
+            <div class="quotation-fields-col" style="flex:1; min-width:220px;">
+              <div class="quotation-actions-row">
+                <a href="#" class="btn btn-outline"><i class="fas fa-percent"></i> Add Discounts/Additional Charges</a>
+                <a href="#" class="btn btn-outline"><i class="fas fa-eye-slash"></i> Hide Totals</a>
+                <label style="color:#888;"><input type="checkbox"> Summarise Total Quantity</label>
+              </div>
+              <div class="quotation-card">
+                <div style="font-weight:700; font-size:1.2rem; margin-bottom:0.5em;">Total (INR) <span style="font-weight:400; font-size:1.1rem;">₹1.00</span></div>
+                <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add More Fields</a>
+                <a href="#" class="quotation-subtitle-link"><i class="fas fa-eye"></i> Show Total In Words</a>
+              </div>
+              <div class="quotation-actions-row">
+                <button type="button" class="btn btn-outline">Add Terms & Conditions</button>
+                <button type="button" class="btn btn-outline">Add Notes</button>
+                <button type="button" class="btn btn-outline">Add Attachments</button>
+                <button type="button" class="btn btn-outline">Add Additional Info</button>
+                <button type="button" class="btn btn-outline">Add Contact Details</button>
+                <button type="button" class="btn btn-outline">Add Signature</button>
+              </div>
+            </div>
+            <div class="quotation-fields-col" style="flex:1; min-width:220px;">
+              <div class="quotation-advanced">
+                <div style="font-weight:600; margin-bottom:0.5em;">Advanced options</div>
+                <label>Display unit as</label>
+                <select>
+                  <option>Merge with quantity</option>
+                  <option>Show separately</option>
+                </select>
+                <label>Show tax summary in invoice</label>
+                <select>
+                  <option>Do not show</option>
+                  <option>Show at bottom</option>
+                </select>
+                <label><input type="checkbox" checked> Hide place/country of supply</label>
+                <label><input type="checkbox"> Add original images in line items</label>
+                <label><input type="checkbox"> Show thumbnails in separate column</label>
+                <label><input type="checkbox"> Show description in full width</label>
+                <label><input type="checkbox"> Hide subtotal for group items</label>
+                <label><input type="checkbox"> Show SKU in Quotation</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="quotation-footer">
+            <button type="button" class="btn btn-outline">Save As Draft</button>
+            <button type="submit" class="btn btn-primary">Save & Continue</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="invoice-create-section" class="invoice-create-section" style="display:none;">
+        <form class="quotation-create-card">
+          <div class="quotation-header">
+            <div>
+              <div class="quotation-title">
+                Invoice <i class="fas fa-pen" style="font-size:1rem; color:#aaa; cursor:pointer;"></i>
+              </div>
+              <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add Subtitle <span style="font-size:1rem;">🧡</span></a>
+            </div>
+            <div class="quotation-logo-upload">
+              <i class="fas fa-image" style="font-size:2rem; color:#bdbdbd;"></i><br>
+              Add Business Logo<br>
+              <span style="font-size:0.9em;">Resolution up to 1080×1080px.<br>PNG or JPEG file.</span>
+            </div>
+          </div>
+
+          <div class="quotation-fields-row">
+            <div class="quotation-fields-col">
+              <label>Invoice No*</label>
+              <input type="text" value="INV0001" />
+              <label>Invoice Date*</label>
+              <input type="date" value="2025-07-04" />
+              <label>Due Date</label>
+              <input type="date" value="2025-07-19" />
+              <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add More Fields</a>
+            </div>
+            <div style="flex:2; min-width:320px; display:flex; gap:2rem;">
+              <div class="quotation-card" style="flex:1;">
+                <div class="quotation-card-title">Invoice From <span style="color:#888; font-weight:400;">Your Details</span></div>
+                <select><option>Ailexity</option></select>
+                <div class="quotation-card-details">
+                  <div style="font-weight:600; margin-bottom:0.2rem;">Business details <a href="#" style="font-size:0.95em; color:#6e00ff; float:right;">Edit</a></div>
+                  <div>Business Name <b>Ailexity</b></div>
+                  <div>Address <b>Karnataka, India</b></div>
+                  <div>GSTIN <b>29ABCDE1234F1Z5</b></div>
+                  <div>PAN <b>ABCDE1234F</b></div>
+                </div>
+              </div>
+              <div class="quotation-card" style="flex:1;">
+                <div class="quotation-card-title">Invoice For <span style="color:#888; font-weight:400;">Client's Details</span></div>
+                <select><option>Select a Client</option></select>
+                <div class="quotation-card-details" style="text-align:center; margin-top:1.2rem;">
+                  Select Client/Business from the list<br>OR<br>
+                  <button type="button" class="btn btn-primary" style="margin-top:0.7rem;">Add New Client</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quotation-additional">
+            <label><input type="checkbox"> Add Shipping Details</label>
+          </div>
+
+          <div class="quotation-options-row">
+            <button type="button" class="btn btn-outline">+ Add GST</button>
+            <select><option>Indian Rupee(INR, ₹)</option></select>
+            <button type="button" class="btn btn-outline">123 Number and Currency Format</button>
+            <button type="button" class="btn btn-outline">Edit Columns/Formulas</button>
+          </div>
+
+          <div class="quotation-table-wrapper">
+            <table class="quotation-table">
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Quantity</th>
+                  <th>Rate</th>
+                  <th>Amount</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <input type="text" placeholder="Name/SKU Id (Required)" />
+                    <div class="quotation-table-options">
+                      <label><input type="checkbox"> Add Description</label>
+                      <label><input type="checkbox"> Add Thumbnail</label>
+                      <label><input type="checkbox"> Add Unit</label>
+                      <select><option>Product</option></select>
+                    </div>
+                  </td>
+                  <td><input type="number" value="1"></td>
+                  <td>₹ 1</td>
+                  <td style="font-weight:600;">₹1.00</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="quotation-table-options">
+              <button type="button" class="btn btn-outline">Add New Line</button>
+              <button type="button" class="btn btn-outline">Add New Group <span style="font-size:1.1em;">🧡</span></button>
+            </div>
+          </div>
+
+          <div class="quotation-fields-row">
+            <div class="quotation-fields-col" style="flex:1; min-width:220px;">
+              <div class="quotation-actions-row">
+                <a href="#" class="btn btn-outline"><i class="fas fa-percent"></i> Add Discounts/Additional Charges</a>
+                <a href="#" class="btn btn-outline"><i class="fas fa-eye-slash"></i> Hide Totals</a>
+                <label style="color:#888;"><input type="checkbox"> Summarise Total Quantity</label>
+              </div>
+              <div class="quotation-card">
+                <div style="font-weight:700; font-size:1.2rem; margin-bottom:0.5em;">Total (INR) <span style="font-weight:400; font-size:1.1rem;">₹1.00</span></div>
+                <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add More Fields</a>
+                <a href="#" class="quotation-subtitle-link"><i class="fas fa-eye"></i> Show Total In Words</a>
+              </div>
+              <div class="quotation-actions-row">
+                <button type="button" class="btn btn-outline">Add Terms & Conditions</button>
+                <button type="button" class="btn btn-outline">Add Notes</button>
+                <button type="button" class="btn btn-outline">Add Attachments</button>
+                <button type="button" class="btn btn-outline">Add Additional Info</button>
+                <button type="button" class="btn btn-outline">Add Contact Details</button>
+                <button type="button" class="btn btn-outline">Add Signature</button>
+              </div>
+            </div>
+            <div class="quotation-fields-col" style="flex:1; min-width:220px;">
+              <div class="quotation-advanced">
+                <div style="font-weight:600; margin-bottom:0.5em;">Advanced options</div>
+                <label>Display unit as</label>
+                <select>
+                  <option>Merge with quantity</option>
+                  <option>Show separately</option>
+                </select>
+                <label>Show tax summary in invoice</label>
+                <select>
+                  <option>Do not show</option>
+                  <option>Show at bottom</option>
+                </select>
+                <label><input type="checkbox" checked> Hide place/country of supply</label>
+                <label><input type="checkbox"> Add original images in line items</label>
+                <label><input type="checkbox"> Show thumbnails in separate column</label>
+                <label><input type="checkbox"> Show description in full width</label>
+                <label><input type="checkbox"> Hide subtotal for group items</label>
+                <label><input type="checkbox"> Show SKU in Invoice</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="quotation-footer">
+            <button type="button" class="btn btn-outline">Save As Draft</button>
+            <button type="submit" class="btn btn-primary">Save & Continue</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="salesorder-create-section" class="salesorder-create-section" style="display:none;">
+        <form class="quotation-create-card">
+          <div class="quotation-header">
+            <div>
+              <div class="quotation-title">
+                Sales Order <i class="fas fa-pen" style="font-size:1rem; color:#aaa; cursor:pointer;"></i>
+              </div>
+              <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add Subtitle <span style="font-size:1rem;">🧡</span></a>
+            </div>
+            <div class="quotation-logo-upload">
+              <i class="fas fa-image" style="font-size:2rem; color:#bdbdbd;"></i><br>
+              Add Business Logo<br>
+              <span style="font-size:0.9em;">Resolution up to 1080×1080px.<br>PNG or JPEG file.</span>
+            </div>
+          </div>
+
+          <div class="quotation-fields-row">
+            <div class="quotation-fields-col">
+              <label>Sales Order No*</label>
+              <input type="text" value="SO0001" />
+              <label>Order Date*</label>
+              <input type="date" value="2025-07-04" />
+              <label>Due Date</label>
+              <input type="date" value="2025-07-19" />
+              <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add More Fields</a>
+            </div>
+            <div style="flex:2; min-width:320px; display:flex; gap:2rem;">
+              <div class="quotation-card" style="flex:1;">
+                <div class="quotation-card-title">Order From <span style="color:#888; font-weight:400;">Your Details</span></div>
+                <select><option>Ailexity</option></select>
+                <div class="quotation-card-details">
+                  <div style="font-weight:600; margin-bottom:0.2rem;">Business details <a href="#" style="font-size:0.95em; color:#6e00ff; float:right;">Edit</a></div>
+                  <div>Business Name <b>Ailexity</b></div>
+                  <div>Address <b>Karnataka, India</b></div>
+                  <div>GSTIN <b>29ABCDE1234F1Z5</b></div>
+                  <div>PAN <b>ABCDE1234F</b></div>
+                </div>
+              </div>
+              <div class="quotation-card" style="flex:1;">
+                <div class="quotation-card-title">Order For <span style="color:#888; font-weight:400;">Client's Details</span></div>
+                <select><option>Select a Client</option></select>
+                <div class="quotation-card-details" style="text-align:center; margin-top:1.2rem;">
+                  Select Client/Business from the list<br>OR<br>
+                  <button type="button" class="btn btn-primary" style="margin-top:0.7rem;">Add New Client</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quotation-additional">
+            <label><input type="checkbox"> Add Shipping Details</label>
+          </div>
+
+          <div class="quotation-options-row">
+            <button type="button" class="btn btn-outline">+ Add GST</button>
+            <select><option>Indian Rupee(INR, ₹)</option></select>
+            <button type="button" class="btn btn-outline">123 Number and Currency Format</button>
+            <button type="button" class="btn btn-outline">Edit Columns/Formulas</button>
+          </div>
+
+          <div class="quotation-table-wrapper">
+            <table class="quotation-table">
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Quantity</th>
+                  <th>Rate</th>
+                  <th>Amount</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <input type="text" placeholder="Name/SKU Id (Required)" />
+                    <div class="quotation-table-options">
+                      <label><input type="checkbox"> Add Description</label>
+                      <label><input type="checkbox"> Add Thumbnail</label>
+                      <label><input type="checkbox"> Add Unit</label>
+                      <select><option>Product</option></select>
+                    </div>
+                  </td>
+                  <td><input type="number" value="1"></td>
+                  <td>₹ 1</td>
+                  <td style="font-weight:600;">₹1.00</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="quotation-table-options">
+              <button type="button" class="btn btn-outline">Add New Line</button>
+              <button type="button" class="btn btn-outline">Add New Group <span style="font-size:1.1em;">🧡</span></button>
+            </div>
+          </div>
+
+          <div class="quotation-fields-row">
+            <div class="quotation-fields-col" style="flex:1; min-width:220px;">
+              <div class="quotation-actions-row">
+                <a href="#" class="btn btn-outline"><i class="fas fa-percent"></i> Add Discounts/Additional Charges</a>
+                <a href="#" class="btn btn-outline"><i class="fas fa-eye-slash"></i> Hide Totals</a>
+                <label style="color:#888;"><input type="checkbox"> Summarise Total Quantity</label>
+              </div>
+              <div class="quotation-card">
+                <div style="font-weight:700; font-size:1.2rem; margin-bottom:0.5em;">Total (INR) <span style="font-weight:400; font-size:1.1rem;">₹1.00</span></div>
+                <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add More Fields</a>
+                <a href="#" class="quotation-subtitle-link"><i class="fas fa-eye"></i> Show Total In Words</a>
+              </div>
+              <div class="quotation-actions-row">
+                <button type="button" class="btn btn-outline">Add Terms & Conditions</button>
+                <button type="button" class="btn btn-outline">Add Notes</button>
+                <button type="button" class="btn btn-outline">Add Attachments</button>
+                <button type="button" class="btn btn-outline">Add Additional Info</button>
+                <button type="button" class="btn btn-outline">Add Contact Details</button>
+                <button type="button" class="btn btn-outline">Add Signature</button>
+              </div>
+            </div>
+            <div class="quotation-fields-col" style="flex:1; min-width:220px;">
+              <div class="quotation-advanced">
+                <div style="font-weight:600; margin-bottom:0.5em;">Advanced options</div>
+                <label>Display unit as</label>
+                <select>
+                  <option>Merge with quantity</option>
+                  <option>Show separately</option>
+                </select>
+                <label>Show tax summary in order</label>
+                <select>
+                  <option>Do not show</option>
+                  <option>Show at bottom</option>
+                </select>
+                <label><input type="checkbox" checked> Hide place/country of supply</label>
+                <label><input type="checkbox"> Add original images in line items</label>
+                <label><input type="checkbox"> Show thumbnails in separate column</label>
+                <label><input type="checkbox"> Show description in full width</label>
+                <label><input type="checkbox"> Hide subtotal for group items</label>
+                <label><input type="checkbox"> Show SKU in Order</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="quotation-footer">
+            <button type="button" class="btn btn-outline">Save As Draft</button>
+            <button type="submit" class="btn btn-primary">Save & Continue</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="deliverychallan-create-section" class="deliverychallan-create-section" style="display:none;">
+        <form class="quotation-create-card">
+          <div class="quotation-header">
+            <div>
+              <div class="quotation-title">
+                Delivery Challan <i class="fas fa-pen" style="font-size:1rem; color:#aaa; cursor:pointer;"></i>
+              </div>
+              <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add Subtitle <span style="font-size:1rem;">🧡</span></a>
+            </div>
+            <div class="quotation-logo-upload">
+              <i class="fas fa-image" style="font-size:2rem; color:#bdbdbd;"></i><br>
+              Add Business Logo<br>
+              <span style="font-size:0.9em;">Resolution up to 1080×1080px.<br>PNG or JPEG file.</span>
+            </div>
+          </div>
+
+          <div class="quotation-fields-row">
+            <div class="quotation-fields-col">
+              <label>Challan No*</label>
+              <input type="text" value="DC0001" />
+              <label>Challan Date*</label>
+              <input type="date" value="2025-07-04" />
+              <label>Due Date</label>
+              <input type="date" value="2025-07-19" />
+              <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add More Fields</a>
+            </div>
+            <div style="flex:2; min-width:320px; display:flex; gap:2rem;">
+              <div class="quotation-card" style="flex:1;">
+                <div class="quotation-card-title">Challan From <span style="color:#888; font-weight:400;">Your Details</span></div>
+                <select><option>Ailexity</option></select>
+                <div class="quotation-card-details">
+                  <div style="font-weight:600; margin-bottom:0.2rem;">Business details <a href="#" style="font-size:0.95em; color:#6e00ff; float:right;">Edit</a></div>
+                  <div>Business Name <b>Ailexity</b></div>
+                  <div>Address <b>Karnataka, India</b></div>
+                  <div>GSTIN <b>29ABCDE1234F1Z5</b></div>
+                  <div>PAN <b>ABCDE1234F</b></div>
+                </div>
+              </div>
+              <div class="quotation-card" style="flex:1;">
+                <div class="quotation-card-title">Challan For <span style="color:#888; font-weight:400;">Client's Details</span></div>
+                <select><option>Select a Client</option></select>
+                <div class="quotation-card-details" style="text-align:center; margin-top:1.2rem;">
+                  Select Client/Business from the list<br>OR<br>
+                  <button type="button" class="btn btn-primary" style="margin-top:0.7rem;">Add New Client</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="quotation-additional">
+            <label><input type="checkbox"> Add Shipping Details</label>
+          </div>
+
+          <div class="quotation-options-row">
+            <button type="button" class="btn btn-outline">+ Add GST</button>
+            <select><option>Indian Rupee(INR, ₹)</option></select>
+            <button type="button" class="btn btn-outline">123 Number and Currency Format</button>
+            <button type="button" class="btn btn-outline">Edit Columns/Formulas</button>
+          </div>
+
+          <div class="quotation-table-wrapper">
+            <table class="quotation-table">
+              <thead>
+                <tr>
+                  <th>Item</th>
+                  <th>Quantity</th>
+                  <th>Rate</th>
+                  <th>Amount</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <input type="text" placeholder="Name/SKU Id (Required)" />
+                    <div class="quotation-table-options">
+                      <label><input type="checkbox"> Add Description</label>
+                      <label><input type="checkbox"> Add Thumbnail</label>
+                      <label><input type="checkbox"> Add Unit</label>
+                      <select><option>Product</option></select>
+                    </div>
+                  </td>
+                  <td><input type="number" value="1"></td>
+                  <td>₹ 1</td>
+                  <td style="font-weight:600;">₹1.00</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="quotation-table-options">
+              <button type="button" class="btn btn-outline">Add New Line</button>
+              <button type="button" class="btn btn-outline">Add New Group <span style="font-size:1.1em;">🧡</span></button>
+            </div>
+          </div>
+
+          <div class="quotation-fields-row">
+            <div class="quotation-fields-col" style="flex:1; min-width:220px;">
+              <div class="quotation-actions-row">
+                <a href="#" class="btn btn-outline"><i class="fas fa-percent"></i> Add Discounts/Additional Charges</a>
+                <a href="#" class="btn btn-outline"><i class="fas fa-eye-slash"></i> Hide Totals</a>
+                <label style="color:#888;"><input type="checkbox"> Summarise Total Quantity</label>
+              </div>
+              <div class="quotation-card">
+                <div style="font-weight:700; font-size:1.2rem; margin-bottom:0.5em;">Total (INR) <span style="font-weight:400; font-size:1.1rem;">₹1.00</span></div>
+                <a href="#" class="quotation-subtitle-link"><i class="fas fa-plus"></i> Add More Fields</a>
+                <a href="#" class="quotation-subtitle-link"><i class="fas fa-eye"></i> Show Total In Words</a>
+              </div>
+              <div class="quotation-actions-row">
+                <button type="button" class="btn btn-outline">Add Terms & Conditions</button>
+                <button type="button" class="btn btn-outline">Add Notes</button>
+                <button type="button" class="btn btn-outline">Add Attachments</button>
+                <button type="button" class="btn btn-outline">Add Additional Info</button>
+                <button type="button" class="btn btn-outline">Add Contact Details</button>
+                <button type="button" class="btn btn-outline">Add Signature</button>
+              </div>
+            </div>
+            <div class="quotation-fields-col" style="flex:1; min-width:220px;">
+              <div class="quotation-advanced">
+                <div style="font-weight:600; margin-bottom:0.5em;">Advanced options</div>
+                <label>Display unit as</label>
+                <select>
+                  <option>Merge with quantity</option>
+                  <option>Show separately</option>
+                </select>
+                <label>Show tax summary in challan</label>
+                <select>
+                  <option>Do not show</option>
+                  <option>Show at bottom</option>
+                </select>
+                <label><input type="checkbox" checked> Hide place/country of supply</label>
+                <label><input type="checkbox"> Add original images in line items</label>
+                <label><input type="checkbox"> Show thumbnails in separate column</label>
+                <label><input type="checkbox"> Show description in full width</label>
+                <label><input type="checkbox"> Hide subtotal for group items</label>
+                <label><input type="checkbox"> Show SKU in Challan</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="quotation-footer">
+            <button type="button" class="btn btn-outline">Save As Draft</button>
+            <button type="submit" class="btn btn-primary">Save & Continue</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Enhanced Dashboard Widgets -->
+      <section class="dashboard-widgets">
+        <div class="widget widget-primary">
+          <div class="widget-icon">
+            <i class="fas fa-file-invoice-dollar"></i>
+        </div>
+          <div class="widget-content">
+            <h3 class="widget-title">Total Invoices</h3>
+            <p class="widget-value">₹ 1,20,000</p>
+            <div class="widget-trend positive">
+              <i class="fas fa-arrow-up"></i>
+              <span>12.5%</span>
+        </div>
+        </div>
+        </div>
+        
+        <div class="widget widget-success">
+          <div class="widget-icon">
+            <i class="fas fa-check-circle"></i>
+          </div>
+          <div class="widget-content">
+            <h3 class="widget-title">Paid Invoices</h3>
+            <p class="widget-value">₹ 80,000</p>
+            <div class="widget-trend positive">
+              <i class="fas fa-arrow-up"></i>
+              <span>8.3%</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="widget widget-warning">
+          <div class="widget-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <div class="widget-content">
+            <h3 class="widget-title">Pending Invoices</h3>
+            <p class="widget-value">₹ 40,000</p>
+            <div class="widget-trend negative">
+              <i class="fas fa-arrow-down"></i>
+              <span>5.2%</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="widget widget-info">
+          <div class="widget-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <div class="widget-content">
+            <h3 class="widget-title">Active Clients</h3>
+            <p class="widget-value">24</p>
+            <div class="widget-trend positive">
+              <i class="fas fa-arrow-up"></i>
+              <span>15.8%</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Charts and Analytics Section -->
+      <section class="analytics-section">
+        <div class="analytics-grid">
+          <div class="chart-card">
+            <div class="chart-header">
+              <h3 class="chart-title">Revenue Overview</h3>
+              <div class="chart-actions">
+                <button class="chart-btn active">7 Days</button>
+                <button class="chart-btn">30 Days</button>
+                <button class="chart-btn">90 Days</button>
+              </div>
+            </div>
+            <div class="chart-placeholder">
+              <i class="fas fa-chart-area"></i>
+              <p>Revenue chart will be displayed here</p>
+            </div>
+          </div>
+          
+          <div class="stats-card">
+            <div class="stats-header">
+              <h3 class="stats-title">Quick Stats</h3>
+            </div>
+            <div class="stats-grid">
+              <div class="stat-item">
+                <div class="stat-icon">
+                  <i class="fas fa-shopping-bag"></i>
+                </div>
+                <div class="stat-content">
+                  <span class="stat-value">156</span>
+                  <span class="stat-label">Orders</span>
+                </div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-icon">
+                  <i class="fas fa-star"></i>
+                </div>
+                <div class="stat-content">
+                  <span class="stat-value">4.8</span>
+                  <span class="stat-label">Rating</span>
+                </div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-icon">
+                  <i class="fas fa-eye"></i>
+                </div>
+                <div class="stat-content">
+                  <span class="stat-value">2.4k</span>
+                  <span class="stat-label">Views</span>
+                </div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-icon">
+                  <i class="fas fa-heart"></i>
+                </div>
+                <div class="stat-content">
+                  <span class="stat-value">89</span>
+                  <span class="stat-label">Likes</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="sales-pipelines-section" style="display:none; background:#fff; border-radius:16px; padding:2rem; margin:2rem; box-shadow:0 4px 20px rgba(0,0,0,0.05); border:1px solid #e2e8f0;">
+        <div style="margin-bottom:1.5rem;">
+          <div style="color:#64748b; font-size:0.95rem; margin-bottom:0.2rem;">
+            Dashboard &nbsp; &gt; &nbsp; Lead Management
+          </div>
+          <h2 style="font-size:1.5rem; font-weight:600; color:#1e293b; margin:0 0 1.2rem 0;">Lead Management <span style="font-size:1.2rem;">✨</span></h2>
+          <div style="display:flex; align-items:center; gap:2rem; border-bottom:1.5px solid #ececec;">
+            <button class="btn btn-primary" style="margin-left:auto;">+ Add New</button>
+          </div>
+        </div>
+        <div style="margin-top:2rem;">
+          <div style="background:#fafaff; border-radius:12px; padding:2rem 1.5rem; box-shadow:0 2px 12px rgba(110,0,255,0.04);">
+            <h3 style="font-size:1.2rem; font-weight:600; color:#18181b; margin-bottom:0.7rem;">Sales Pipeline</h3>
+            <div style="color:#888; font-size:1.05rem; margin-bottom:1.2rem;">This is a sample description of your Sales Pipeline - A way to track your potential leads as they progress through different statuses.</div>
+            <div style="display:flex; gap:2.5rem; flex-wrap:wrap; margin-bottom:1.2rem;">
+              <div>Open<br><b>0</b></div>
+              <div>Contacted<br><b>0</b></div>
+              <div>Proposal Sent<br><b>0</b></div>
+              <div>Deal Done<br><b>0</b></div>
+              <div>Lost<br><b>0</b></div>
+              <div>Not Serviceable<br><b>0</b></div>
+            </div>
+            <div style="display:flex; gap:1rem;">
+              <button class="btn btn-outline">View Leads</button>
+              <button class="btn btn-outline">Edit Pipeline</button>
+              <button class="btn btn-outline"><i class="fas fa-ellipsis-h"></i></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="add-lead-section" class="add-lead-section" style="display:none;">
+        <div class="add-lead-header">
+          <button id="back-to-pipelines" class="add-lead-back-btn">&#8592;</button>
+          <div>
+            <div class="add-lead-breadcrumb">Ailexity &nbsp; &gt; &nbsp; Lead Management &nbsp; &gt; &nbsp; Add New Lead</div>
+            <h2 class="add-lead-title">Add New Lead</h2>
+          </div>
+        </div>
+        <div class="add-lead-card">
+          <h3 class="add-lead-section-title">Lead Details</h3>
+          <form id="add-lead-form" class="add-lead-form">
+            <div class="add-lead-grid">
+              <div class="form-group">
+                <label for="lead-contact-name">Contact Name*<span class="form-subtext">Full name of the lead contact</span></label>
+                <input id="lead-contact-name" type="text" required />
+              </div>
+              <div class="form-group">
+                <label for="lead-country">Contact Country*<span class="form-subtext">Country of the lead</span></label>
+                <select id="lead-country"><option>India</option></select>
+              </div>
+              <div class="form-group">
+                <label for="lead-phone">Phone</label>
+                <div class="phone-input-group">
+                  <span class="phone-country">🇮🇳 +91</span>
+                  <input id="lead-phone" type="text" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="lead-email">Email</label>
+                <input id="lead-email" type="email" />
+              </div>
+              <div class="form-group">
+                <label for="lead-org">Prospect Organisation*<span class="form-subtext">Company or organisation the lead belongs to</span></label>
+                <select id="lead-org" required><option>Select...</option></select>
+              </div>
+              <div class="form-group">
+                <label for="lead-designation">Designation<span class="form-subtext">Designation, role or position of the lead</span></label>
+                <input id="lead-designation" type="text" />
+              </div>
+              <div class="form-group full-width">
+                <label for="lead-subject">Lead Subject*<span class="form-subtext">Brief 4-5 words on what they're looking for</span></label>
+                <input id="lead-subject" type="text" placeholder="E.g. Mobile App Development" required />
+              </div>
+              <div class="form-group full-width">
+                <label for="lead-description">Additional Description<span class="form-subtext">Add all additional details, including links that may be helpful</span></label>
+                <textarea id="lead-description"></textarea>
+              </div>
+              <div class="form-group">
+                <label for="lead-pipeline">Select Sales Pipeline*<span class="form-subtext">All leads belong to a particular Sales Pipeline for effective tracking</span></label>
+                <select id="lead-pipeline" required><option>Sales Pipeline</option></select>
+              </div>
+              <div class="form-group">
+                <label for="lead-stage">Select Stage*<span class="form-subtext">Select the stage that the lead should belong to</span></label>
+                <select id="lead-stage" required><option>Open</option></select>
+              </div>
+            </div>
+            <hr class="add-lead-divider" />
+            <div class="form-group full-width">
+              <label>Labels</label>
+              <div class="add-lead-labels-row"><input type="checkbox" id="add-labels" /> <label for="add-labels" style="font-weight:400;">Add Labels</label></div>
+            </div>
+            <div class="add-lead-actions">
+              <button type="submit" class="btn btn-primary">Add Lead</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section id="forms-section" style="display:none; background:#fff; border-radius:16px; padding:2rem; margin:2rem; box-shadow:0 4px 20px rgba(0,0,0,0.05); border:1px solid #e2e8f0;">
+        <div style="margin-bottom:1.5rem;">
+          <div style="color:#64748b; font-size:0.95rem; margin-bottom:0.2rem;">
+            Dashboard &nbsp; &gt; &nbsp; Lead Management &nbsp; &gt; &nbsp; All forms
+          </div>
+          <div style="display:flex; align-items:center; justify-content:space-between;">
+            <h2 style="font-size:1.5rem; font-weight:600; color:#1e293b; margin:0;">All forms <span style="font-size:1.2rem;">✨</span></h2>
+            <button class="btn btn-primary">+ Create Form</button>
+          </div>
+          <div style="display:flex; gap:2.5rem; margin-top:1.5rem; border-bottom:1.5px solid #ececec;">
+            <button class="forms-tab active">All Forms</button>
+            <button class="forms-tab">Active Forms</button>
+            <button class="forms-tab">Inactive Forms</button>
+            <button class="forms-tab">Deleted Forms</button>
+          </div>
+        </div>
+        <div style="margin-top:2rem;">
+          <div style="display:flex; align-items:center; gap:2rem; margin-bottom:1.2rem;">
+            <div style="font-weight:600; font-size:1.08rem;">Filters</div>
+            <a href="#" style="color:#888; font-size:1.01rem; text-decoration:underline;">Clear All Filters</a>
+            <div style="margin-left:auto; display:flex; align-items:center; gap:0.5rem;">
+              <input type="text" placeholder="Search Forms" style="padding:0.5em 1em; border-radius:7px; border:1.5px solid #ececec; font-size:1.05rem;" />
+              <button class="btn btn-outline" style="padding:0.5em 1.2em;">&#8594;</button>
+            </div>
+          </div>
+          <div style="margin-bottom:1.2rem; color:#888; font-size:1.01rem;">Applied Filters<br><span style="background:#f3f4f6; border-radius:6px; padding:0.2em 0.8em; margin-right:0.5em;">Status: All</span></div>
+          <div style="color:#888; font-size:1.1rem; margin-bottom:1.2rem;">no Forms found</div>
+          <div style="overflow-x:auto;">
+            <table style="width:100%; border-collapse:collapse;">
+              <thead style="background:#fafaff;">
+                <tr style="color:#888; font-size:1.01rem;">
+                  <th style="padding:0.8em 1em; text-align:left;">Form Name</th>
+                  <th style="padding:0.8em 1em; text-align:left;">Sales Pipeline</th>
+                  <th style="padding:0.8em 1em; text-align:left;">Status</th>
+                  <th style="padding:0.8em 1em; text-align:left;">Last Modified</th>
+                  <th style="padding:0.8em 1em; text-align:left;">Captured Leads</th>
+                  <th style="padding:0.8em 1em; text-align:left;">Created At</th>
+                  <th style="padding:0.8em 1em; text-align:left;">Creator</th>
+                  <th style="padding:0.8em 1em; text-align:left;"><button class="btn btn-outline">Show/Hide Columns</button></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td colspan="8" style="padding:2em; text-align:center; color:#888;">no Forms found</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="all-leads-section" style="display:none; background:#fff; border-radius:16px; padding:2rem; margin:2rem; box-shadow:0 4px 20px rgba(0,0,0,0.05); border:1px solid #e2e8f0;">
+        <div style="color:#64748b; font-size:0.95rem; margin-bottom:0.2rem;">
+          Dashboard &nbsp; &gt; &nbsp; All Leads
+        </div>
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1.5rem;">
+          <h2 style="font-size:2rem; font-weight:600; color:#18181b; margin:0;">Ailexity Leads</h2>
+          <button class="btn btn-primary" style="background:#f472b6; color:#fff; font-size:1.1rem; min-width:140px;">+ Add Lead</button>
+        </div>
+        <div style="display:flex; gap:2.5rem; align-items:center; margin-bottom:1.5rem;">
+          <div style="display:flex; gap:1.2rem;">
+            <button class="leads-status-tab" style="background:none; border:none; color:#7c3aed; font-weight:500; border-bottom:2.5px solid #7c3aed; padding:0.5em 1em;">Today's Activity</button>
+            <button class="leads-status-tab" style="background:none; border:none; color:#888; font-weight:500; padding:0.5em 1em;">All</button>
+            <button class="leads-status-tab" style="background:none; border:none; color:#888; font-weight:500; padding:0.5em 1em;">New</button>
+            <button class="leads-status-tab" style="background:none; border:none; color:#888; font-weight:500; padding:0.5em 1em;">Open</button>
+            <button class="leads-status-tab" style="background:none; border:none; color:#888; font-weight:500; padding:0.5em 1em;">Deal Done</button>
+            <button class="leads-status-tab" style="background:none; border:none; color:#888; font-weight:500; padding:0.5em 1em;">Lost</button>
+            <button class="leads-status-tab" style="background:none; border:none; color:#888; font-weight:500; padding:0.5em 1em;">Not Serviceable</button>
+            <button class="leads-status-tab" style="background:none; border:none; color:#888; font-weight:500; padding:0.5em 1em;">Deleted Leads</button>
+          </div>
+          <div style="margin-left:auto; display:flex; gap:0.7rem; align-items:center;">
+            <button class="btn btn-outline" style="font-size:1.01rem;">Download CSV</button>
+            <input type="text" placeholder="Search Leads" style="padding:0.5em 1em; border-radius:7px; border:1.5px solid #ececec; font-size:1.05rem;" />
+            <button class="btn btn-outline" style="padding:0.5em 1.2em;">&#8594;</button>
+          </div>
+        </div>
+        <div style="background:#fafaff; border-radius:12px; padding:1.5rem; margin-bottom:1.5rem;">
+          <div style="font-weight:600; font-size:1.08rem; margin-bottom:0.7rem;">Filters <span style="color:#888; font-weight:400; font-size:0.98rem; margin-left:1.2rem; cursor:pointer;">Clear All Filters</span></div>
+          <div style="margin-bottom:0.7rem; color:#888; font-size:1.01rem;">Applied Filters<br><span style="background:#f3f4f6; border-radius:6px; padding:0.2em 0.8em; margin-right:0.5em;">Status: Open, New</span><span style="background:#f3f4f6; border-radius:6px; padding:0.2em 0.8em; margin-right:0.5em;">Next Activity: &lt; Jul 05, 25</span></div>
+        </div>
+        <div style="overflow-x:auto;">
+          <table style="width:100%; border-collapse:collapse;">
+            <thead style="background:#fafaff;">
+              <tr style="color:#888; font-size:1.01rem;">
+                <th style="padding:0.8em 1em; text-align:left;">Lead Name</th>
+                <th style="padding:0.8em 1em; text-align:left;">Status</th>
+                <th style="padding:0.8em 1em; text-align:left;">Next Activity</th>
+                <th style="padding:0.8em 1em; text-align:left;">Deal Value</th>
+                <th style="padding:0.8em 1em; text-align:left;">Owner</th>
+                <th style="padding:0.8em 1em; text-align:left;">Created At</th>
+                <th style="padding:0.8em 1em; text-align:left;">Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td colspan="7" style="padding:2em; text-align:center; color:#888;">no Leads found</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="workflows-section" style="display:none; background:#fff; border-radius:16px; padding:2rem; margin:2rem; box-shadow:0 4px 20px rgba(0,0,0,0.05); border:1px solid #e2e8f0;">
+        <div style="color:#64748b; font-size:0.95rem; margin-bottom:0.2rem;">
+          Dashboard &nbsp; &gt; &nbsp; Workflows Management
+        </div>
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1.5rem;">
+          <h2 style="font-size:2rem; font-weight:600; color:#18181b; margin:0;">Workflows Management</h2>
+          <button class="btn btn-primary" style="background:#f472b6; color:#fff; font-size:1.1rem; min-width:140px;">+ Create New</button>
+        </div>
+        <div style="margin-bottom:1.5rem; display:flex; justify-content:flex-end;">
+          <button class="btn btn-outline" style="font-size:1.01rem;">Show/Hide Columns</button>
+        </div>
+        <div style="overflow-x:auto;">
+          <table style="width:100%; border-collapse:collapse;">
+            <thead style="background:#fafaff;">
+              <tr style="color:#888; font-size:1.01rem;">
+                <th style="padding:0.8em 1em; text-align:left;">Name</th>
+                <th style="padding:0.8em 1em; text-align:left;">Description</th>
+                <th style="padding:0.8em 1em; text-align:left;">Type</th>
+                <th style="padding:0.8em 1em; text-align:left;">Created By</th>
+                <th style="padding:0.8em 1em; text-align:left;">Created At</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td colspan="5" style="padding:2em; text-align:center; color:#888;">no workflows found</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="display:flex; justify-content:center; align-items:center; margin-top:2.5rem;">
+          <div style="background:#f3f4f6; border-radius:50%; width:100px; height:100px; display:flex; align-items:center; justify-content:center;">
+            <svg width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="24" fill="#ede9fe"/><path d="M24 16v16M16 24h16" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="create-workflow-section" style="display:none; background:#fff; border-radius:16px; padding:2.5rem 2rem; margin:2rem; max-width:900px; margin-left:auto; margin-right:auto; box-shadow:0 4px 20px rgba(0,0,0,0.05); border:1px solid #e2e8f0;">
+        <h2 style="font-size:1.7rem; font-weight:600; color:#18181b; margin-bottom:2.2rem;">Workflow Details</h2>
+        <form>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem 2.5rem; margin-bottom:2.2rem;">
+            <div style="display:flex; flex-direction:column;">
+              <label style="font-weight:500; margin-bottom:0.5rem;">Name of Workflow<span style='color:#a21caf;'>*</span></label>
+              <input type="text" placeholder="Workflow Name" style="padding:0.7em 1em; border-radius:7px; border:1.5px solid #ececec; font-size:1.08rem;" required />
+            </div>
+            <div style="display:flex; flex-direction:column; grid-column:span 2;">
+              <label style="font-weight:500; margin-bottom:0.5rem;">Describe your Workflow</label>
+              <textarea rows="2" style="padding:0.7em 1em; border-radius:7px; border:1.5px solid #ececec; font-size:1.08rem;"></textarea>
+            </div>
+            <div style="display:flex; flex-direction:column;">
+              <label style="font-weight:500; margin-bottom:0.5rem;">Workflow Type<span style='color:#a21caf;'>*</span></label>
+              <select style="padding:0.7em 1em; border-radius:7px; border:1.5px solid #ececec; font-size:1.08rem;">
+                <option>Vendor Leads</option>
+                <option>Expenditure</option>
+                <option>Invoice</option>
+                <option>Quotation</option>
+              </select>
+            </div>
+            <div style="display:flex; flex-direction:column;">
+              <label style="font-weight:500; margin-bottom:0.5rem;">Super Approver</label>
+              <select style="padding:0.7em 1em; border-radius:7px; border:1.5px solid #ececec; font-size:1.08rem;">
+                <option>Select...</option>
+              </select>
+            </div>
+          </div>
+          <h3 style="font-size:1.25rem; font-weight:600; color:#18181b; margin-bottom:1.2rem;">Stages</h3>
+          <div id="workflow-stages-list" style="display:flex; flex-direction:column; gap:1.1rem; margin-bottom:1.5rem;">
+            <div style="display:flex; align-items:center; gap:0.7rem; background:#f8fafc; border-radius:8px; padding:0.7em 1em;">
+              <span style="font-size:1.2rem; cursor:grab;">&#9776;</span>
+              <input type="text" value="New" style="flex:1; border:none; background:transparent; font-size:1.08rem;" readonly />
+              <button type="button" style="background:none; border:none; color:#888; font-size:1.1rem; cursor:pointer;"><i class="fas fa-pen"></i></button>
+              <button type="button" style="background:none; border:none; color:#888; font-size:1.1rem; cursor:pointer;"><i class="fas fa-trash"></i></button>
+            </div>
+            <div style="display:flex; align-items:center; gap:0.7rem; background:#f8fafc; border-radius:8px; padding:0.7em 1em;">
+              <span style="font-size:1.2rem; cursor:grab;">&#9776;</span>
+              <input type="text" value="In Progress" style="flex:1; border:none; background:transparent; font-size:1.08rem;" readonly />
+              <button type="button" style="background:none; border:none; color:#888; font-size:1.1rem; cursor:pointer;"><i class="fas fa-pen"></i></button>
+              <button type="button" style="background:none; border:none; color:#888; font-size:1.1rem; cursor:pointer;"><i class="fas fa-trash"></i></button>
+            </div>
+            <div style="display:flex; align-items:center; gap:0.7rem; background:#f8fafc; border-radius:8px; padding:0.7em 1em;">
+              <span style="font-size:1.2rem; cursor:grab;">&#9776;</span>
+              <input type="text" value="Review" style="flex:1; border:none; background:transparent; font-size:1.08rem;" readonly />
+              <button type="button" style="background:none; border:none; color:#888; font-size:1.1rem; cursor:pointer;"><i class="fas fa-pen"></i></button>
+              <button type="button" style="background:none; border:none; color:#888; font-size:1.1rem; cursor:pointer;"><i class="fas fa-trash"></i></button>
+            </div>
+          </div>
+          <div style="display:flex; justify-content:center; margin-bottom:2.2rem;">
+            <button type="button" class="btn btn-outline" style="color:#7c3aed; border-color:#7c3aed; font-size:1.08rem; padding:0.6em 1.5em;">+ Add New Stage</button>
+          </div>
+          <button type="submit" class="btn btn-primary" style="background:#7c3aed; color:#fff; font-size:1.1rem; min-width:160px;">Create Workflow</button>
+        </form>
+      </section>
+
+      <section id="expenditure-workflows-section" style="display:none; background:#fff; border-radius:16px; padding:2rem; margin:2rem; box-shadow:0 4px 20px rgba(0,0,0,0.05); border:1px solid #e2e8f0;">
+        <div style="color:#64748b; font-size:0.95rem; margin-bottom:0.2rem;">
+          Dashboard &nbsp; &gt; &nbsp; Expenditure Workflows
+        </div>
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1.5rem;">
+          <h2 style="font-size:2rem; font-weight:600; color:#18181b; margin:0;">Expenditure Workflows</h2>
+          <button class="btn btn-primary" style="background:#f472b6; color:#fff; font-size:1.1rem; min-width:140px;">+ Create New</button>
+        </div>
+        <div style="margin-bottom:1.5rem; display:flex; justify-content:flex-end;">
+          <button class="btn btn-outline" style="font-size:1.01rem;">Show/Hide Columns</button>
+        </div>
+        <div style="overflow-x:auto;">
+          <table style="width:100%; border-collapse:collapse;">
+            <thead style="background:#fafaff;">
+              <tr style="color:#888; font-size:1.01rem;">
+                <th style="padding:0.8em 1em; text-align:left;">Name</th>
+                <th style="padding:0.8em 1em; text-align:left;">Description</th>
+                <th style="padding:0.8em 1em; text-align:left;">Type</th>
+                <th style="padding:0.8em 1em; text-align:left;">Created By</th>
+                <th style="padding:0.8em 1em; text-align:left;">Created At</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td colspan="5" style="padding:2em; text-align:center; color:#888;">no expenditure workflows found</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="display:flex; justify-content:center; align-items:center; margin-top:2.5rem;">
+          <div style="background:#f3f4f6; border-radius:50%; width:100px; height:100px; display:flex; align-items:center; justify-content:center;">
+            <svg width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="24" fill="#ede9fe"/><path d="M24 16v16M16 24h16" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+      </section>
+      <section id="invoice-workflows-section" style="display:none; background:#fff; border-radius:16px; padding:2rem; margin:2rem; box-shadow:0 4px 20px rgba(0,0,0,0.05); border:1px solid #e2e8f0;">
+        <div style="color:#64748b; font-size:0.95rem; margin-bottom:0.2rem;">
+          Dashboard &nbsp; &gt; &nbsp; Invoice Workflows
+        </div>
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1.5rem;">
+          <h2 style="font-size:2rem; font-weight:600; color:#18181b; margin:0;">Invoice Workflows</h2>
+          <button class="btn btn-primary" style="background:#f472b6; color:#fff; font-size:1.1rem; min-width:140px;">+ Create New</button>
+        </div>
+        <div style="margin-bottom:1.5rem; display:flex; justify-content:flex-end;">
+          <button class="btn btn-outline" style="font-size:1.01rem;">Show/Hide Columns</button>
+        </div>
+        <div style="overflow-x:auto;">
+          <table style="width:100%; border-collapse:collapse;">
+            <thead style="background:#fafaff;">
+              <tr style="color:#888; font-size:1.01rem;">
+                <th style="padding:0.8em 1em; text-align:left;">Name</th>
+                <th style="padding:0.8em 1em; text-align:left;">Description</th>
+                <th style="padding:0.8em 1em; text-align:left;">Type</th>
+                <th style="padding:0.8em 1em; text-align:left;">Created By</th>
+                <th style="padding:0.8em 1em; text-align:left;">Created At</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td colspan="5" style="padding:2em; text-align:center; color:#888;">no invoice workflows found</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="display:flex; justify-content:center; align-items:center; margin-top:2.5rem;">
+          <div style="background:#f3f4f6; border-radius:50%; width:100px; height:100px; display:flex; align-items:center; justify-content:center;">
+            <svg width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="24" fill="#ede9fe"/><path d="M24 16v16M16 24h16" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+      </section>
+      <section id="quotation-workflows-section" style="display:none; background:#fff; border-radius:16px; padding:2rem; margin:2rem; box-shadow:0 4px 20px rgba(0,0,0,0.05); border:1px solid #e2e8f0;">
+        <div style="color:#64748b; font-size:0.95rem; margin-bottom:0.2rem;">
+          Dashboard &nbsp; &gt; &nbsp; Quotation Workflows
+        </div>
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1.5rem;">
+          <h2 style="font-size:2rem; font-weight:600; color:#18181b; margin:0;">Quotation Workflows</h2>
+          <button class="btn btn-primary" style="background:#f472b6; color:#fff; font-size:1.1rem; min-width:140px;">+ Create New</button>
+        </div>
+        <div style="margin-bottom:1.5rem; display:flex; justify-content:flex-end;">
+          <button class="btn btn-outline" style="font-size:1.01rem;">Show/Hide Columns</button>
+        </div>
+        <div style="overflow-x:auto;">
+          <table style="width:100%; border-collapse:collapse;">
+            <thead style="background:#fafaff;">
+              <tr style="color:#888; font-size:1.01rem;">
+                <th style="padding:0.8em 1em; text-align:left;">Name</th>
+                <th style="padding:0.8em 1em; text-align:left;">Description</th>
+                <th style="padding:0.8em 1em; text-align:left;">Type</th>
+                <th style="padding:0.8em 1em; text-align:left;">Created By</th>
+                <th style="padding:0.8em 1em; text-align:left;">Created At</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td colspan="5" style="padding:2em; text-align:center; color:#888;">no quotation workflows found</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="display:flex; justify-content:center; align-items:center; margin-top:2.5rem;">
+          <div style="background:#f3f4f6; border-radius:50%; width:100px; height:100px; display:flex; align-items:center; justify-content:center;">
+            <svg width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="24" fill="#ede9fe"/><path d="M24 16v16M16 24h16" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Fullscreen Panels (keeping existing structure) -->
+  <div id="sales-fullscreen-panel" class="fullscreen-panel">
+    <div class="fullscreen-panel-content">
+      <button id="close-sales-panel" class="close-btn">&times;</button>
+      <h2>Sales Options</h2>
+      <div class="sales-options-list">
+        <div class="sales-option-row">Clients & Prospects <span class="sales-option-arrow">&#8250;</span></div>
+        <div class="sales-option-row">Quotation & Estimates <span class="sales-option-arrow">&#8250;</span></div>
+        <div class="sales-option-row">Invoices <span class="sales-option-arrow">&#8250;</span></div>
+        <div class="sales-option-row">Payment Receipts <span class="sales-option-arrow">&#8250;</span></div>
+        <div class="sales-option-row">Sales Orders <span class="sales-option-arrow">&#8250;</span></div>
+        <div class="sales-option-row">Delivery Challans <span class="sales-option-arrow">&#8250;</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="sales-panel-in-main" class="sales-panel-in-main" style="display:none;">
+    <button id="close-sales-panel" class="close-btn">&times;</button>
+    <h2>Sales Options</h2>
+    <div class="sales-options-list">
+      <div class="sales-option-row">Clients & Prospects <span class="sales-option-arrow">&#8250;</span></div>
+      <div class="sales-option-row">Quotation & Estimates <span class="sales-option-arrow">&#8250;</span></div>
+      <div class="sales-option-row">Invoices <span class="sales-option-arrow">&#8250;</span></div>
+      <div class="sales-option-row">Payment Receipts <span class="sales-option-arrow">&#8250;</span></div>
+      <div class="sales-option-row">Sales Orders <span class="sales-option-arrow">&#8250;</span></div>
+      <div class="sales-option-row">Delivery Challans <span class="sales-option-arrow">&#8250;</span></div>
+    </div>
+  </div>
+
+  <div id="purchases-fullscreen-panel" class="fullscreen-panel">
+    <div class="fullscreen-panel-content">
+      <button id="close-purchases-panel" class="close-btn">&times;</button>
+      <h2>Purchases Options</h2>
+      <div class="purchases-options-list">
+        <div class="purchases-option-row">Vendors Leads <span class="purchases-option-arrow">&#8250;</span></div>
+        <div class="purchases-option-row">Vendors & Suppliers <span class="purchases-option-arrow">&#8250;</span></div>
+        <div class="purchases-option-row">Purchases and Expenses <span class="purchases-option-arrow">&#8250;</span></div>
+        <div class="purchases-option-row">Purchase orders <span class="purchases-option-arrow">&#8250;</span></div>
+        <div class="purchases-option-row">Payout Receipts <span class="purchases-option-arrow">&#8250;</span></div>
+        <div class="purchases-option-row">Debit Notes <span class="purchases-option-arrow">&#8250;</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="purchases-panel-in-main" class="purchases-panel-in-main" style="display:none;">
+    <button id="close-purchases-panel" class="close-btn">&times;</button>
+    <h2>Purchases Options</h2>
+    <div class="purchases-options-list">
+      <div class="purchases-option-row">Vendors Leads <span class="purchases-option-arrow">&#8250;</span></div>
+      <div class="purchases-option-row">Vendors & Suppliers <span class="purchases-option-arrow">&#8250;</span></div>
+      <div class="purchases-option-row">Purchases and Expenses <span class="purchases-option-arrow">&#8250;</span></div>
+      <div class="purchases-option-row">Purchase orders <span class="purchases-option-arrow">&#8250;</span></div>
+      <div class="purchases-option-row">Payout Receipts <span class="purchases-option-arrow">&#8250;</span></div>
+      <div class="purchases-option-row">Debit Notes <span class="purchases-option-arrow">&#8250;</span></div>
+    </div>
+  </div>
+    
+
+  <div id="accounting-fullscreen-panel" class="fullscreen-panel">
+    <div class="fullscreen-panel-content">
+      <button id="close-accounting-panel" class="close-btn">&times;</button>
+      <h2>Accounting Options</h2>
+      <div class="accounting-options-list">
+        <div class="accounting-option-row">Account Groups <span class="accounting-option-arrow">&#8250;</span></div>
+        <div class="accounting-option-row">Chart of Accounts <span class="accounting-option-arrow">&#8250;</span></div>
+        <div class="accounting-option-row">Voucher Books<span class="accounting-option-arrow">&#8250;</span></div>
+        <div class="accounting-option-row">Balance sheet <span class="accounting-option-arrow">&#8250;</span></div>
+        <div class="accounting-option-row">Trial Balance <span class="accounting-option-arrow">&#8250;</span></div>
+        <div class="accounting-option-row">Profit and Loss <span class="accounting-option-arrow">&#8250;</span></div>
+        <div class="accounting-option-row">Income Statement <span class="accounting-option-arrow">&#8250;</span></div>
+        <div class="accounting-option-row">Day Book <span class="accounting-option-arrow">&#8250;</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="salescrm-fullscreen-panel" class="fullscreen-panel">
+    <div class="fullscreen-panel-content">
+      <button id="close-salescrm-panel" class="close-btn">&times;</button>
+      <h2>Sales CRM Options</h2>
+      <div class="salescrm-options-list">
+        <div class="salescrm-option-row">All Pipelines <span class="salescrm-option-arrow">&#8250;</span></div>
+        <div class="salescrm-option-row">Forms <span class="salescrm-option-arrow">&#8250;</span></div>
+        <div class="salescrm-option-row">All Leads <span class="salescrm-option-arrow">&#8250;</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="workflows-fullscreen-panel" class="fullscreen-panel">
+    <div class="fullscreen-panel-content">
+      <button id="close-workflows-panel" class="close-btn">&times;</button>
+      <h2>Workflows Options</h2>
+      <div class="workflows-options-list">
+        <div class="workflows-option-row">All Workflows <span class="workflows-option-arrow">&#8250;</span></div>
+        <div class="workflows-option-row">Expenditure Workflows <span class="workflows-option-arrow">&#8250;</span></div>
+        <div class="workflows-option-row">Invoice Workflows <span class="workflows-option-arrow">&#8250;</span></div>
+        <div class="workflows-option-row">Quotation Workflows <span class="workflows-option-arrow">&#8250;</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="bankpayments-fullscreen-panel" class="fullscreen-panel">
+    <div class="fullscreen-panel-content">
+      <button id="close-bankpayments-panel" class="close-btn">&times;</button>
+      <!-- Option list removed as per user request -->
+    </div>
+  </div>
+
+  <div id="profile-fullscreen-panel" class="fullscreen-panel">
+    <div class="fullscreen-panel-content">
+      <button id="close-profile-panel" class="close-btn">&times;</button>
+      <h2>Profile Options</h2>
+      <div class="profile-options-list">
+        <div class="profile-option-row">View Profile <span class="profile-option-arrow">&#8250;</span></div>
+        <div class="profile-option-row">Edit Profile <span class="profile-option-arrow">&#8250;</span></div>
+        <div class="profile-option-row">Manage Portfolio <span class="profile-option-arrow">&#8250;</span></div>
+        <div class="profile-option-row">Manage Testimonials <span class="profile-option-arrow">&#8250;</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="manageteam-fullscreen-panel" class="fullscreen-panel">
+    <div class="fullscreen-panel-content">
+      <button id="close-manageteam-panel" class="close-btn">&times;</button>
+      <h2>Manage Team Options</h2>
+      <div class="manageteam-options-list">
+        <div class="manageteam-option-row">Manage Users <span class="manageteam-option-arrow">&#8250;</span></div>
+        <div class="manageteam-option-row">Manage team roles <span class="manageteam-option-arrow">&#8250;</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="greetings-fullscreen-panel" class="fullscreen-panel">
+    <div class="fullscreen-panel-content">
+      <button id="close-greetings-panel" class="close-btn">&times;</button>
+      <h2>Greetings Options</h2>
+      <div class="greetings-options-list">
+        <div class="greetings-option-row">Email Templates <span class="greetings-option-arrow">&#8250;</span></div>
+        <div class="greetings-option-row">SMS Templates <span class="greetings-option-arrow">&#8250;</span></div>
+        <div class="greetings-option-row">WhatsApp Messages <span class="greetings-option-arrow">&#8250;</span></div>
+        <div class="greetings-option-row">Automated Greetings <span class="greetings-option-arrow">&#8250;</span></div>
+        <div class="greetings-option-row">Campaign Management <span class="greetings-option-arrow">&#8250;</span></div>
+        <div class="greetings-option-row">Message Scheduling <span class="greetings-option-arrow">&#8250;</span></div>
+        <div class="greetings-option-row">Response Tracking <span class="greetings-option-arrow">&#8250;</span></div>
+        <div class="greetings-option-row">Analytics & Reports <span class="greetings-option-arrow">&#8250;</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="businesssettings-fullscreen-panel" class="fullscreen-panel">
+    <div class="fullscreen-panel-content">
+      <button id="close-businesssettings-panel" class="close-btn">&times;</button>
+      <h2>Business Settings Options</h2>
+      <div class="businesssettings-options-list">
+        <div class="businesssettings-option-row">Company Information <span class="businesssettings-option-arrow">&#8250;</span></div>
+        <div class="businesssettings-option-row">Tax Configuration <span class="businesssettings-option-arrow">&#8250;</span></div>
+        <div class="businesssettings-option-row">Currency Settings <span class="businesssettings-option-arrow">&#8250;</span></div>
+        <div class="businesssettings-option-row">Invoice Settings <span class="businesssettings-option-arrow">&#8250;</span></div>
+        <div class="businesssettings-option-row">Email Configuration <span class="businesssettings-option-arrow">&#8250;</span></div>
+        <div class="businesssettings-option-row">Integration Settings <span class="businesssettings-option-arrow">&#8250;</span></div>
+        <div class="businesssettings-option-row">Backup & Security <span class="businesssettings-option-arrow">&#8250;</span></div>
+        <div class="businesssettings-option-row">System Preferences <span class="businesssettings-option-arrow">&#8250;</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="aichatbot-fullscreen-panel" class="fullscreen-panel">
+    <div class="fullscreen-panel-content">
+      <button id="close-aichatbot-panel" class="close-btn">&times;</button>
+      <h2>AI Chatbot Options</h2>
+      <div class="aichatbot-options-list">
+        <div class="aichatbot-option-row">Chat Interface <span class="aichatbot-option-arrow">&#8250;</span></div>
+        <div class="aichatbot-option-row">Knowledge Base <span class="aichatbot-option-arrow">&#8250;</span></div>
+        <div class="aichatbot-option-row">Training Data <span class="aichatbot-option-arrow">&#8250;</span></div>
+        <div class="aichatbot-option-row">Response Templates <span class="aichatbot-option-arrow">&#8250;</span></div>
+        <div class="aichatbot-option-row">Analytics Dashboard <span class="aichatbot-option-arrow">&#8250;</span></div>
+        <div class="aichatbot-option-row">Integration Settings <span class="aichatbot-option-arrow">&#8250;</span></div>
+        <div class="aichatbot-option-row">Performance Metrics <span class="aichatbot-option-arrow">&#8250;</span></div>
+        <div class="aichatbot-option-row">Customization <span class="aichatbot-option-arrow">&#8250;</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Payment Record Modal -->
+  <div id="payment-record-modal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <button id="close-payment-record-modal" class="modal-close-btn">&times;</button>
+      <h2>Record Payment Received <i class="fas fa-info-circle" style="font-size:1rem; color:#b0a7c3;"></i></h2>
+      <div style="color:#888; font-size:1.05rem; margin-bottom:1.2rem;">Payment Receipt Date: <b style="color:#18181b;">Jul 04, 2025</b></div>
+      <form class="payment-record-form">
+        <div class="payment-record-row">
+      <div>
+            <label>Payment Method<span style="color:#e10098;">*</span></label>
+            <select>
+              <option>Select...</option>
+              <option>Cash</option>
+              <option>Bank Transfer</option>
+              <option>UPI</option>
+            </select>
+      </div>
+          <div>
+            <label>Deposited To<span style="color:#e10098;">*</span></label>
+            <select>
+              <option>Select Payment Account</option>
+            </select>
+    </div>
+    </div>
+        <div class="payment-record-row">
+          <div>
+            <label>Payment Ledger <span style="font-size:1.1em;">✨</span></label>
+            <select>
+              <option>Select Ledger</option>
+            </select>
+    </div>
+          <div></div>
+    </div>
+        <div class="payment-record-row">
+          <div>
+            <label>Amount Received (A)<span style="color:#e10098;">*</span></label>
+            <input type="text" placeholder="INR" />
+  </div>
+          <div>
+            <label>TDS (%)</label>
+            <input type="text" placeholder="" />
+          </div>
+        </div>
+        <div class="payment-record-row">
+          <div>
+            <label>TDS Withheld (B)</label>
+            <input type="text" placeholder="INR" style="border:1.5px solid #c4a7ef;" />
+          </div>
+          <div>
+            <label>Transaction Charge (C)</label>
+            <input type="text" placeholder="INR" />
+          </div>
+        </div>
+        <div style="display:flex; gap:1.2rem; margin-bottom:0.2rem;">
+          <button type="button" class="payment-record-link-btn"><i class="fas fa-plus"></i> Add Reference ID</button>
+          <button type="button" class="payment-record-link-btn"><i class="fas fa-plus"></i> Add Additional Notes</button>
+        </div>
+        <div class="payment-record-actions">
+          <button type="button" id="cancel-payment-record" style="background:none; border:none; color:#888; font-size:1.08rem; font-weight:500; cursor:pointer;">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save & Continue</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Payout Record Modal -->
+  <div id="payout-record-modal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <button id="close-payout-record-modal" class="modal-close-btn">&times;</button>
+      <h2>Record Payout Made <i class="fas fa-info-circle" style="font-size:1rem; color:#b0a7c3;"></i></h2>
+      <div style="color:#888; font-size:1.05rem; margin-bottom:1.2rem;">Payout Receipt Date: <b style="color:#18181b;">Jul 04, 2025</b></div>
+      <form class="payout-record-form">
+        <div class="payout-record-row">
+      <div>
+            <label>Payment Method<span style="color:#e10098;">*</span></label>
+            <select>
+              <option>Select...</option>
+              <option>Cash</option>
+              <option>Bank Transfer</option>
+              <option>UPI</option>
+            </select>
+      </div>
+          <div>
+            <label>Paid From<span style="color:#e10098;">*</span></label>
+            <select>
+              <option>Select Payment Account</option>
+            </select>
+    </div>
+    </div>
+        <div class="payout-record-row">
+          <div>
+            <label>Payment Ledger <span style="font-size:1.1em;">✨</span></label>
+            <select>
+              <option>Select Ledger</option>
+            </select>
+    </div>
+          <div></div>
+    </div>
+        <div class="payout-record-row">
+          <div>
+            <label>Amount Paid (A)<span style="color:#e10098;">*</span></label>
+            <input type="text" placeholder="INR" />
+  </div>
+          <div>
+            <label>TDS (%)</label>
+            <input type="text" placeholder="" />
+          </div>
+        </div>
+        <div class="payout-record-row">
+          <div>
+            <label>TDS Withheld (B)</label>
+            <input type="text" placeholder="INR" style="border:1.5px solid #c4a7ef;" />
+          </div>
+          <div>
+            <label>Transaction Charge (C)</label>
+            <input type="text" placeholder="INR" />
+          </div>
+        </div>
+        <div style="display:flex; gap:1.2rem; margin-bottom:0.2rem;">
+          <button type="button" class="payout-record-link-btn"><i class="fas fa-plus"></i> Add Reference ID</button>
+          <button type="button" class="payout-record-link-btn"><i class="fas fa-plus"></i> Add Additional Notes</button>
+        </div>
+        <div class="payout-record-actions">
+          <button type="button" id="cancel-payout-record" style="background:none; border:none; color:#888; font-size:1.08rem; font-weight:500; cursor:pointer;">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save & Continue</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Edit Pipeline Modal -->
+  <div id="edit-pipeline-modal" class="modal" style="display:none;">
+    <div class="modal-content edit-pipeline-modal-content">
+      <button id="close-edit-pipeline-modal" class="modal-close-btn">&times;</button>
+      <h2 class="edit-pipeline-title">Edit Pipeline <span style="font-size:1.1rem;">✨</span></h2>
+      <form id="edit-pipeline-form">
+        <div class="edit-pipeline-fields">
+          <label class="edit-pipeline-label">Pipeline Name
+            <input type="text" class="edit-pipeline-input" value="Sales Pipeline" />
+          </label>
+          <label class="edit-pipeline-label">Description
+            <textarea class="edit-pipeline-input" style="min-height:48px;">This is a sample description of your Sales Pipeline - A way to track your potential leads as they progress through different statuses.</textarea>
+          </label>
+        </div>
+        <div class="edit-pipeline-stages-header">
+          <span style="font-weight:600; font-size:1.08rem;">Edit Pipeline Stages</span>
+          <button type="button" id="add-pipeline-stage" class="edit-pipeline-add-stage">+ Add New Stage</button>
+        </div>
+        <div class="edit-pipeline-stage-legend">
+          <span class="stage-dot stage-dot-open"></span> Open
+          <span class="stage-dot stage-dot-done"></span> Deal Done
+          <span class="stage-dot stage-dot-lost"></span> Lost
+          <span class="stage-dot stage-dot-ns"></span> Not Serviceable
+        </div>
+        <div class="edit-pipeline-stages-list">
+          <div class="edit-pipeline-stages-header-row">
+            <span>Stage Name</span>
+            <span>Closure Chances (%)</span>
+          </div>
+          <div class="edit-pipeline-stage-row">
+            <span class="stage-dot stage-dot-open"></span>
+            <input type="text" class="edit-pipeline-stage-name" value="Open" />
+            <input type="number" class="edit-pipeline-stage-chance" value="10" />
+            <button type="button" class="edit-pipeline-delete-stage"><i class="fas fa-trash"></i></button>
+          </div>
+          <div class="edit-pipeline-stage-row">
+            <span class="stage-dot stage-dot-open"></span>
+            <input type="text" class="edit-pipeline-stage-name" value="Contacted" />
+            <input type="number" class="edit-pipeline-stage-chance" value="20" />
+            <button type="button" class="edit-pipeline-delete-stage"><i class="fas fa-trash"></i></button>
+          </div>
+          <div class="edit-pipeline-stage-row">
+            <span class="stage-dot stage-dot-open"></span>
+            <input type="text" class="edit-pipeline-stage-name" value="Proposal Sent" />
+            <input type="number" class="edit-pipeline-stage-chance" value="50" />
+            <button type="button" class="edit-pipeline-delete-stage"><i class="fas fa-trash"></i></button>
+          </div>
+          <div class="edit-pipeline-stage-row">
+            <span class="stage-dot stage-dot-done"></span>
+            <input type="text" class="edit-pipeline-stage-name" value="Deal Done" disabled />
+            <input type="number" class="edit-pipeline-stage-chance" value="100" disabled />
+            <button type="button" class="edit-pipeline-delete-stage"><i class="fas fa-trash"></i></button>
+          </div>
+          <div class="edit-pipeline-stage-row">
+            <span class="stage-dot stage-dot-lost"></span>
+            <input type="text" class="edit-pipeline-stage-name" value="Lost" />
+            <input type="number" class="edit-pipeline-stage-chance" value="0" />
+            <button type="button" class="edit-pipeline-delete-stage"><i class="fas fa-trash"></i></button>
+          </div>
+          <div class="edit-pipeline-stage-row">
+            <span class="stage-dot stage-dot-ns"></span>
+            <input type="text" class="edit-pipeline-stage-name" value="Not Serviceable" />
+            <input type="number" class="edit-pipeline-stage-chance" value="0" />
+            <button type="button" class="edit-pipeline-delete-stage"><i class="fas fa-trash"></i></button>
+          </div>
+        </div>
+        <div class="edit-pipeline-actions">
+          <button type="button" id="cancel-edit-pipeline" class="btn btn-outline">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Customer View Modal -->
+  <div id="customer-view-modal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <span id="close-customer-view-modal" class="modal-close-btn">&times;</span>
+      <h2 id="customer-view-title">Customer Details</h2>
+      <div class="customer-view-card">
+        <h3 class="customer-view-section-title"><span>📝</span> Basic Customer Info</h3>
+        <div class="customer-basic-info-grid" id="view-basic-info-grid">
+          <!-- Name, Email, Phone, Status (as grid) -->
+        </div>
+      </div>
+      <div class="customer-view-card">
+        <h3 class="customer-view-section-title"><span>💬</span> Communication Log</h3>
+        <ul id="view-comm-log"></ul>
+      </div>
+      <div class="customer-view-card">
+        <h3 class="customer-view-section-title"><span>🛒</span> Sales History</h3>
+        <ul id="view-sales-history"></ul>
+      </div>
+      <div class="customer-view-card">
+        <h3 class="customer-view-section-title"><span>🎯</span> Follow-Up Notes</h3>
+        <ul id="view-followup-notes"></ul>
+      </div>
+      <div class="customer-view-card">
+        <h3 class="customer-view-section-title"><span>📁</span> Attached Files (optional)</h3>
+        <ul id="view-attached-files"></ul>
+      </div>
+      <div class="customer-view-card">
+        <h3 class="customer-view-section-title"><span>🧑‍💼</span> Assigned User/Agent</h3>
+        <ul id="view-assigned-user"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="src/js/dashboard.js"></script>
+</body>
+</html> 

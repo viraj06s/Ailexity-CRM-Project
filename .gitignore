@@ -1,0 +1,88 @@
+# Environment Variables
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# OS-specific
+.DS_Store
+.AppleDouble
+.LSOverride
+desktop.ini
+$RECYCLE.BIN/
+
+# Node.js (if used in future)
+node_modules/
+package-lock.json
+yarn.lock
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+
+# Dependencies
+bower_components/
+vendor/
+
+# Build & Dist
+dist/
+build/
+out/
+.cache/
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*.temp
+
+# Private/Config files
+config.local.js
+config.local.json
+local.json
+secrets.json
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing
+coverage/
+.nyc_output/
+
+# Compiled files
+*.min.js.map
+*.min.css.map
+.compiled/
+
+# API Keys and Credentials (ensure these are never committed)
+.apikey
+apikey.txt
+credentials
+credentials.json
+private_key*
+
+# VS Code extensions (optional)
+.vscode/extensions.json
+
+# macOS Finder
+.Spotlight-V100
+.Trashes
